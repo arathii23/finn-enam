@@ -1,125 +1,265 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T08:38:04.202565+00:00",
+  "generated_at": "2026-12-07T23:00:10.823804+00:00",
   "checks": {
-    "finished_at": "2026-12-07T08:38:04+00:00",
+    "finished_at": "2026-12-07T23:00:10+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-07T08:38:04+00:00",
+    "last_full_check_at": "2026-12-07T23:00:10+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-07T08:38:03+00:00",
+        "checked_at": "2026-12-07T23:00:09+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-07T08:37:55+00:00",
+        "checked_at": "2026-12-07T23:00:01+00:00",
         "error": null,
-        "announcements": 1
+        "announcements": 3
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-07T08:38:04+00:00",
+        "checked_at": "2026-12-07T23:00:10+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-07T08:37:51+00:00",
+        "checked_at": "2026-12-07T22:59:57+00:00",
         "error": null,
-        "announcements": 3
+        "announcements": 1
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-07T08:37:53+00:00",
+        "checked_at": "2026-12-07T22:59:59+00:00",
         "error": null,
-        "announcements": 0
+        "announcements": 1
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-07T08:37:58+00:00",
+        "checked_at": "2026-12-07T23:00:04+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-07T08:37:54+00:00",
+        "checked_at": "2026-12-07T23:00:00+00:00",
         "error": null,
-        "announcements": 3
+        "announcements": 2
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-07T08:37:50+00:00",
+        "checked_at": "2026-12-07T22:59:56+00:00",
         "error": null,
-        "announcements": 2
+        "announcements": 0
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-07T08:37:56+00:00",
-        "error": null,
-        "announcements": 3
-      },
-      {
-        "symbol": "MARUTI",
-        "state": "fetched",
-        "checked_at": "2026-12-07T08:37:57+00:00",
+        "checked_at": "2026-12-07T23:00:02+00:00",
         "error": null,
         "announcements": 2
       },
       {
+        "symbol": "MARUTI",
+        "state": "fetched",
+        "checked_at": "2026-12-07T23:00:03+00:00",
+        "error": null,
+        "announcements": 0
+      },
+      {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-07T08:37:52+00:00",
+        "checked_at": "2026-12-07T22:59:58+00:00",
         "error": null,
-        "announcements": 1
+        "announcements": 0
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-07T08:37:59+00:00",
-        "error": null,
-        "announcements": 3
-      },
-      {
-        "symbol": "TITAN",
-        "state": "fetched",
-        "checked_at": "2026-12-07T08:38:01+00:00",
+        "checked_at": "2026-12-07T23:00:05+00:00",
         "error": null,
         "announcements": 1
       },
       {
+        "symbol": "TITAN",
+        "state": "fetched",
+        "checked_at": "2026-12-07T23:00:07+00:00",
+        "error": null,
+        "announcements": 3
+      },
+      {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-07T08:38:02+00:00",
+        "checked_at": "2026-12-07T23:00:08+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-07T08:38:00+00:00",
+        "checked_at": "2026-12-07T23:00:06+00:00",
         "error": null,
-        "announcements": 3
+        "announcements": 2
       }
     ]
   },
   "window": {
-    "from": "2026-12-01",
-    "to": "2026-12-07",
+    "from": "2026-12-02",
+    "to": "2026-12-08",
     "days": 7
   },
   "items": [
+    {
+      "id": "ann_d2e5e4fa95ae0c7e",
+      "version": "6097355409fe94c1",
+      "symbol": "HDFCBANK",
+      "published_at": "2026-12-07T17:52:08+00:00",
+      "category": "management_change",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "Management / board change",
+      "subject": "HDFC Bank Limited has informed the Exchange about change in Management",
+      "headline": "HDFC Bank Limited has informed the Exchange about change in Management",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_07122026232143_SE_Intimation-_Rakesh_Singh.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_710d1323947ef897",
+      "version": "f67eba94fc51aeab",
+      "symbol": "BHARTIARTL",
+      "published_at": "2026-12-07T17:45:41+00:00",
+      "category": "agm_egm",
+      "base_tier": 2,
+      "tier": 2,
+      "tier_reason": "Shareholder vote / postal ballot",
+      "subject": "Bharti Airtel Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
+      "headline": "Bharti Airtel Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_07122026230719_Stx_Intimation_Results.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_a87093f9fee4098e",
+      "version": "91f4c64cd188a14c",
+      "symbol": "TITAN",
+      "published_at": "2026-12-07T12:21:31+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
+      "headline": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/TITAN_07122026175119_SECPRedemption07122026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_e297a89eac813810",
+      "version": "61ed7df860845b29",
+      "symbol": "BHARTIARTL",
+      "published_at": "2026-12-07T12:19:53+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "Bharti Airtel Limited has informed the Exchange regarding 'Update on Conversion of Partly Paid-Up Equity Shares into Fully Paid-Up Equity Shares, Upon Receipt of First and Final Call.'.",
+      "headline": "Bharti Airtel Limited has informed the Exchange regarding 'Update on Conversion of Partly Paid-Up Equity Shares into Fully Paid-Up Equity Shares, Upon Receipt of First and Final Call.'.",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_07122026174934_STX_Intimation.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_2819c2cfad5b50f0",
+      "version": "917acfb491767eef",
+      "symbol": "TITAN",
+      "published_at": "2026-12-07T12:19:27+00:00",
+      "category": "earnings_call",
+      "base_tier": 2,
+      "tier": 2,
+      "tier_reason": "Earnings call / investor interaction",
+      "subject": "Titan Company Limited has informed the Exchange about Schedule of meet",
+      "headline": "Titan Company Limited has informed the Exchange about Schedule of meet",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/TITAN_07122026174900_SEintimation_7_Dec_26.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_58fa590914cc4869",
+      "version": "5a5b6627891a14bd",
+      "symbol": "ULTRACEMCO",
+      "published_at": "2026-12-07T11:12:54+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "UltraTech Cement Limited has informed the Exchange about Copy of Newspaper Publication",
+      "headline": "UltraTech Cement Limited has informed the Exchange about Copy of Newspaper Publication",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO_07122026164047_SEIntimation07122026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_06fa0d51dacd92ac",
+      "version": "f473dcf304199cb3",
+      "symbol": "TRENT",
+      "published_at": "2026-12-07T10:38:38+00:00",
+      "category": "earnings_call",
+      "base_tier": 2,
+      "tier": 2,
+      "tier_reason": "Earnings call / investor interaction",
+      "subject": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
+      "headline": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/TRENT_07122026155938_InvestorAnalystMeeting7122026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
     {
       "id": "ann_050e3c6df0b6319f",
       "version": "2cabcc5fb18f2808",
@@ -1133,66 +1273,6 @@
       "headline": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
       "source": {
         "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_24112026131238_BhartiAirtelSTXdisclosure.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_bcacaa5dae257548",
-      "version": "db993dedbb71536c",
-      "symbol": "SUNPHARMA",
-      "published_at": "2026-11-23T15:05:38+00:00",
-      "category": "credit_rating",
-      "base_tier": 1,
-      "tier": 1,
-      "tier_reason": "Credit rating",
-      "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
-      "headline": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_23112026203508_Intimation_to_SE_-_GTC_SP_Credit_Rating.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_3c221be5e67a9a33",
-      "version": "32af220822fedcf5",
-      "symbol": "HINDUNILVR",
-      "published_at": "2026-11-23T12:39:28+00:00",
-      "category": "earnings_call",
-      "base_tier": 2,
-      "tier": 2,
-      "tier_reason": "Earnings call / investor interaction",
-      "subject": "Hindustan Unilever Limited has informed the Exchange about Schedule of meet",
-      "headline": "Hindustan Unilever Limited has informed the Exchange about Schedule of meet",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/HINDUNILVR_23112026180814_SEIntimationInvestorMeeting23112026Signed.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_c61c3021c0d15765",
-      "version": "e21821a012212210",
-      "symbol": "TITAN",
-      "published_at": "2026-11-23T11:26:24+00:00",
-      "category": "credit_rating",
-      "base_tier": 1,
-      "tier": 1,
-      "tier_reason": "Credit rating",
-      "subject": "Titan Company Limited has informed the Exchange about Credit Rating",
-      "headline": "Titan Company Limited has informed the Exchange about Credit Rating",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/TITAN_23112026164341_SEcreditrating23112026.pdf"
       },
       "facts": [],
       "extraction": {
