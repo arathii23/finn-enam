@@ -1,122 +1,122 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T11:00:21.737603+00:00",
+  "generated_at": "2026-12-08T23:37:47.163990+00:00",
   "checks": {
-    "finished_at": "2026-12-08T11:00:21+00:00",
+    "finished_at": "2026-12-08T23:37:47+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-08T11:00:21+00:00",
+    "last_full_check_at": "2026-12-08T23:37:47+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-08T11:00:20+00:00",
+        "checked_at": "2026-12-08T23:37:46+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-08T11:00:12+00:00",
+        "checked_at": "2026-12-08T23:37:37+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-08T11:00:21+00:00",
+        "checked_at": "2026-12-08T23:37:47+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-08T11:00:08+00:00",
+        "checked_at": "2026-12-08T23:37:33+00:00",
         "error": null,
-        "announcements": 2
+        "announcements": 1
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-08T11:00:10+00:00",
+        "checked_at": "2026-12-08T23:37:35+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-08T11:00:15+00:00",
+        "checked_at": "2026-12-08T23:37:41+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-08T11:00:11+00:00",
+        "checked_at": "2026-12-08T23:37:36+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-08T11:00:07+00:00",
+        "checked_at": "2026-12-08T23:37:32+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-08T11:00:13+00:00",
+        "checked_at": "2026-12-08T23:37:38+00:00",
         "error": null,
-        "announcements": 4
+        "announcements": 2
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-08T11:00:14+00:00",
+        "checked_at": "2026-12-08T23:37:39+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-08T11:00:09+00:00",
+        "checked_at": "2026-12-08T23:37:34+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-08T11:00:16+00:00",
+        "checked_at": "2026-12-08T23:37:42+00:00",
         "error": null,
-        "announcements": 1
+        "announcements": 0
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-08T11:00:18+00:00",
+        "checked_at": "2026-12-08T23:37:44+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-08T11:00:19+00:00",
+        "checked_at": "2026-12-08T23:37:45+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-08T11:00:17+00:00",
+        "checked_at": "2026-12-08T23:37:43+00:00",
         "error": null,
         "announcements": 2
       }
     ]
   },
   "window": {
-    "from": "2026-12-02",
-    "to": "2026-12-08",
+    "from": "2026-12-03",
+    "to": "2026-12-09",
     "days": 7
   },
   "items": [
@@ -1333,26 +1333,6 @@
       "headline": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
       "source": {
         "url": "https://nsearchives.nseindia.in/corporate/PAM_25112026112131_PressRelease25112026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_9a1ebf97c264da92",
-      "version": "3af9deb348fdf1ac",
-      "symbol": "LT",
-      "published_at": "2026-11-24T12:03:27+00:00",
-      "category": "earnings_call",
-      "base_tier": 2,
-      "tier": 2,
-      "tier_reason": "Earnings call / investor interaction",
-      "subject": "Larsen & Toubro Limited has informed the Exchange about Schedule of meet",
-      "headline": "Larsen & Toubro Limited has informed the Exchange about Schedule of meet",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/PAM_24112026173302_Intimation24112026.pdf"
       },
       "facts": [],
       "extraction": {
