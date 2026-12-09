@@ -1,114 +1,114 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T23:37:47.163990+00:00",
+  "generated_at": "2026-12-09T11:39:58.603900+00:00",
   "checks": {
-    "finished_at": "2026-12-08T23:37:47+00:00",
+    "finished_at": "2026-12-09T11:39:58+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-08T23:37:47+00:00",
+    "last_full_check_at": "2026-12-09T11:39:58+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-08T23:37:46+00:00",
+        "checked_at": "2026-12-09T11:39:57+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-08T23:37:37+00:00",
+        "checked_at": "2026-12-09T11:39:47+00:00",
         "error": null,
-        "announcements": 3
+        "announcements": 4
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-08T23:37:47+00:00",
+        "checked_at": "2026-12-09T11:39:58+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-08T23:37:33+00:00",
+        "checked_at": "2026-12-09T11:39:43+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-08T23:37:35+00:00",
+        "checked_at": "2026-12-09T11:39:45+00:00",
         "error": null,
-        "announcements": 1
+        "announcements": 2
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-08T23:37:41+00:00",
+        "checked_at": "2026-12-09T11:39:50+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-08T23:37:36+00:00",
+        "checked_at": "2026-12-09T11:39:46+00:00",
         "error": null,
-        "announcements": 3
+        "announcements": 4
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-08T23:37:32+00:00",
+        "checked_at": "2026-12-09T11:39:42+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-08T23:37:38+00:00",
+        "checked_at": "2026-12-09T11:39:48+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-08T23:37:39+00:00",
+        "checked_at": "2026-12-09T11:39:49+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-08T23:37:34+00:00",
+        "checked_at": "2026-12-09T11:39:44+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-08T23:37:42+00:00",
+        "checked_at": "2026-12-09T11:39:52+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-08T23:37:44+00:00",
+        "checked_at": "2026-12-09T11:39:54+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-08T23:37:45+00:00",
+        "checked_at": "2026-12-09T11:39:56+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-08T23:37:43+00:00",
+        "checked_at": "2026-12-09T11:39:53+00:00",
         "error": null,
         "announcements": 2
       }
@@ -120,6 +120,66 @@
     "days": 7
   },
   "items": [
+    {
+      "id": "ann_344eee00834c6a82",
+      "version": "6a08e35d05191cbc",
+      "symbol": "HDFCBANK",
+      "published_at": "2026-12-09T10:38:38+00:00",
+      "category": "agm_egm",
+      "base_tier": 2,
+      "tier": 2,
+      "tier_reason": "Shareholder vote / postal ballot",
+      "subject": "HDFC Bank Limited has informed the Exchange regarding Notice of Postal Ballot",
+      "headline": "HDFC Bank Limited has informed the Exchange regarding Notice of Postal Ballot",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_09122026160728_SE_Intimation-_Postal_Ballot_Notice-_Dec_2026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_0d439d12fd14cb1c",
+      "version": "ec280a4db224065c",
+      "symbol": "BHARTIARTL",
+      "published_at": "2026-12-09T10:37:09+00:00",
+      "category": "litigation",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "Litigation / regulatory order",
+      "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+      "headline": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_09122026160631_BhartiAirtelReg30disclosure.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_45135d296bc2824c",
+      "version": "9eba6e1941c9dd6c",
+      "symbol": "ICICIBANK",
+      "published_at": "2026-12-09T09:41:08+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+      "headline": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ICICI2022_09122026150706_BSENSE09122026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
     {
       "id": "ann_ae9893f8dfb161a3",
       "version": "e4fc3bdcc1bc8222",
@@ -1253,86 +1313,6 @@
       "headline": "HDFC Bank Limited has informed the Exchange regarding Change in Director(s) of the company.",
       "source": {
         "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_25112026180104_SE_intimation-_HKB.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_d9752edf1a3fffa9",
-      "version": "276dece670e7e3af",
-      "symbol": "INFY",
-      "published_at": "2026-11-25T09:30:59+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Infosys Limited has informed the Exchange regarding 'Infosys Becomes the World s First Organization to Achieve CMMI AI Maturity (AIM) Level 5'.",
-      "headline": "Infosys Limited has informed the Exchange regarding 'Infosys Becomes the World s First Organization to Achieve CMMI AI Maturity (AIM) Level 5'.",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/Infosys_25112026150030_PR_25112026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_3129cadb3127f5a0",
-      "version": "8b1db303d8865b58",
-      "symbol": "ICICIBANK",
-      "published_at": "2026-11-25T08:23:43+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulation, 2015.",
-      "headline": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulation, 2015.",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/ICICI2022_25112026135254_BSENSE_25112026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_350f95102695c83b",
-      "version": "c9cc8e8937119136",
-      "symbol": "MARUTI",
-      "published_at": "2026-11-25T07:12:05+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Maruti Suzuki India Limited has informed the Exchange about Shifting of Corporate Office of Registrar and Transfer Agent (RTA) of the Company",
-      "headline": "Maruti Suzuki India Limited has informed the Exchange about Shifting of Corporate Office of Registrar and Transfer Agent (RTA) of the Company",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_25112026123715_StxIntimation_ChangeinRTAaddress_25Nov20267.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_84e78e3946c339f0",
-      "version": "1f0468f6f3de9ca5",
-      "symbol": "LT",
-      "published_at": "2026-11-25T05:51:43+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-      "headline": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/PAM_25112026112131_PressRelease25112026.pdf"
       },
       "facts": [],
       "extraction": {
