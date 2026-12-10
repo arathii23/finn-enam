@@ -1,125 +1,185 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T11:39:58.603900+00:00",
+  "generated_at": "2026-12-10T03:19:32.768245+00:00",
   "checks": {
-    "finished_at": "2026-12-09T11:39:58+00:00",
+    "finished_at": "2026-12-10T03:19:32+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-09T11:39:58+00:00",
+    "last_full_check_at": "2026-12-10T03:19:32+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-09T11:39:57+00:00",
+        "checked_at": "2026-12-10T03:19:31+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-09T11:39:47+00:00",
+        "checked_at": "2026-12-10T03:19:23+00:00",
         "error": null,
-        "announcements": 4
+        "announcements": 3
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-09T11:39:58+00:00",
+        "checked_at": "2026-12-10T03:19:32+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-09T11:39:43+00:00",
+        "checked_at": "2026-12-10T03:19:18+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-09T11:39:45+00:00",
+        "checked_at": "2026-12-10T03:19:21+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-09T11:39:50+00:00",
+        "checked_at": "2026-12-10T03:19:26+00:00",
         "error": null,
-        "announcements": 1
+        "announcements": 2
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-09T11:39:46+00:00",
+        "checked_at": "2026-12-10T03:19:22+00:00",
         "error": null,
         "announcements": 4
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-09T11:39:42+00:00",
+        "checked_at": "2026-12-10T03:19:17+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-09T11:39:48+00:00",
+        "checked_at": "2026-12-10T03:19:24+00:00",
         "error": null,
-        "announcements": 2
+        "announcements": 3
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-09T11:39:49+00:00",
+        "checked_at": "2026-12-10T03:19:25+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-09T11:39:44+00:00",
+        "checked_at": "2026-12-10T03:19:20+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-09T11:39:52+00:00",
+        "checked_at": "2026-12-10T03:19:27+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-09T11:39:54+00:00",
-        "error": null,
-        "announcements": 3
-      },
-      {
-        "symbol": "TRENT",
-        "state": "fetched",
-        "checked_at": "2026-12-09T11:39:56+00:00",
+        "checked_at": "2026-12-10T03:19:29+00:00",
         "error": null,
         "announcements": 2
       },
       {
+        "symbol": "TRENT",
+        "state": "fetched",
+        "checked_at": "2026-12-10T03:19:30+00:00",
+        "error": null,
+        "announcements": 1
+      },
+      {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-09T11:39:53+00:00",
+        "checked_at": "2026-12-10T03:19:28+00:00",
         "error": null,
         "announcements": 2
       }
     ]
   },
   "window": {
-    "from": "2026-12-03",
-    "to": "2026-12-09",
+    "from": "2026-12-04",
+    "to": "2026-12-10",
     "days": 7
   },
   "items": [
+    {
+      "id": "ann_47f623b192da5d74",
+      "version": "dc11137e8c637a10",
+      "symbol": "HINDUNILVR",
+      "published_at": "2026-12-09T13:23:50+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "Newspaper Publication dated 9th December, 2026",
+      "headline": "Newspaper Publication dated 9th December, 2026",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/HINDUNILVR_09122026185336_SEintimationNewpaperAd09122026signed.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_6a17b6ee26632ec3",
+      "version": "ee963200d6c02a09",
+      "symbol": "LT",
+      "published_at": "2026-12-09T13:15:05+00:00",
+      "category": "M&A",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "M&A / restructuring",
+      "subject": "Larsen & Toubro Limited has informed the Exchange about Updates with regard to Scheme of Amalgamation amongst the Company and L&T Power Development Limited, a wholly owned subsidiary of the Company",
+      "headline": "Larsen & Toubro Limited has informed the Exchange about Updates with regard to Scheme of Amalgamation amongst the Company and L&T Power Development Limited, a wholly owned subsidiary of the Company",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/AB_09122026184434_LT_SE_Intimation_PDLMerger1stMotionOrder_091226.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_1ecb2867daca5360",
+      "version": "66cd442e5797fad3",
+      "symbol": "ULTRACEMCO",
+      "published_at": "2026-12-09T11:48:39+00:00",
+      "category": "litigation",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "Litigation / regulatory order",
+      "subject": "UltraTech Cement Limited has informed the Exchange about order passed by Deputy Commissioner of Commercial Taxes, (Audit)-2, DGSTO, Kalaburagi, Karnataka",
+      "headline": "UltraTech Cement Limited has informed the Exchange about order passed by Deputy Commissioner of Commercial Taxes, (Audit)-2, DGSTO, Kalaburagi, Karnataka",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_09122026171818_SE_Letter.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
     {
       "id": "ann_344eee00834c6a82",
       "version": "6a08e35d05191cbc",
@@ -1293,26 +1353,6 @@
       "headline": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meetings",
       "source": {
         "url": "https://nsearchives.nseindia.in/corporate/TRENT_26112026105032_InvestorAnalystMeeting26112026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_86ba9963c655fea3",
-      "version": "71a522bc6637e956",
-      "symbol": "HDFCBANK",
-      "published_at": "2026-11-25T12:31:31+00:00",
-      "category": "management_change",
-      "base_tier": 1,
-      "tier": 1,
-      "tier_reason": "Management / board change",
-      "subject": "HDFC Bank Limited has informed the Exchange regarding Change in Director(s) of the company.",
-      "headline": "HDFC Bank Limited has informed the Exchange regarding Change in Director(s) of the company.",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_25112026180104_SE_intimation-_HKB.pdf"
       },
       "facts": [],
       "extraction": {
