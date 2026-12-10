@@ -1,125 +1,205 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T03:19:32.768245+00:00",
+  "generated_at": "2026-12-10T18:34:03.557661+00:00",
   "checks": {
-    "finished_at": "2026-12-10T03:19:32+00:00",
+    "finished_at": "2026-12-10T18:34:03+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-10T03:19:32+00:00",
+    "last_full_check_at": "2026-12-10T18:34:03+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-10T03:19:31+00:00",
+        "checked_at": "2026-12-10T18:34:02+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-10T03:19:23+00:00",
+        "checked_at": "2026-12-10T18:33:53+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-10T03:19:32+00:00",
+        "checked_at": "2026-12-10T18:34:03+00:00",
         "error": null,
-        "announcements": 0
+        "announcements": 1
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-10T03:19:18+00:00",
+        "checked_at": "2026-12-10T18:33:47+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-10T03:19:21+00:00",
+        "checked_at": "2026-12-10T18:33:50+00:00",
         "error": null,
-        "announcements": 2
+        "announcements": 3
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-10T03:19:26+00:00",
+        "checked_at": "2026-12-10T18:33:57+00:00",
         "error": null,
-        "announcements": 2
+        "announcements": 1
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-10T03:19:22+00:00",
+        "checked_at": "2026-12-10T18:33:51+00:00",
         "error": null,
-        "announcements": 4
+        "announcements": 3
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-10T03:19:17+00:00",
+        "checked_at": "2026-12-10T18:33:46+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-10T03:19:24+00:00",
+        "checked_at": "2026-12-10T18:33:55+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-10T03:19:25+00:00",
+        "checked_at": "2026-12-10T18:33:56+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-10T03:19:20+00:00",
+        "checked_at": "2026-12-10T18:33:49+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-10T03:19:27+00:00",
+        "checked_at": "2026-12-10T18:33:58+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-10T03:19:29+00:00",
+        "checked_at": "2026-12-10T18:34:00+00:00",
         "error": null,
-        "announcements": 2
+        "announcements": 3
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-10T03:19:30+00:00",
+        "checked_at": "2026-12-10T18:34:01+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-10T03:19:28+00:00",
+        "checked_at": "2026-12-10T18:33:59+00:00",
         "error": null,
         "announcements": 2
       }
     ]
   },
   "window": {
-    "from": "2026-12-04",
-    "to": "2026-12-10",
+    "from": "2026-12-05",
+    "to": "2026-12-11",
     "days": 7
   },
   "items": [
+    {
+      "id": "ann_a4bed23bdc318a15",
+      "version": "1132570bb2a6f455",
+      "symbol": "TITAN",
+      "published_at": "2026-12-10T18:30:08+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
+      "headline": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/TITAN_10122026235956_SECPRedemption10122026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_ab383348062f33a8",
+      "version": "f5f66289914fa06b",
+      "symbol": "ICICIBANK",
+      "published_at": "2026-12-10T13:26:12+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "ICICI Bank Limited has informed the Exchange about disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - This is to inform you that ICICI Bank Limited, acting through its IFSC Banking Unit, has, today, at 3:25 p.m. IST priced USD 60 million Senior Unsecured Floating Rate Notes under the USD 7.5 billion Global Medium Term Note Programme of the Bank.",
+      "headline": "ICICI Bank Limited has informed the Exchange about disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - This is to inform you that ICICI Bank Limited, acting through its IFSC Banking Unit, has, today, at 3:25 p.m. IST priced USD 60 million Senior Unsecured Floating Rate Notes under the USD 7.5 billion Global Medium Term Note Programme of the Bank.",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ICICI2022_10122026185434_NSEBSE10122026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_8f1fd26c45275415",
+      "version": "6b7a78b0f87e87f3",
+      "symbol": "CERA",
+      "published_at": "2026-12-10T07:25:24+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "Cera Sanitaryware Limited has informed the Exchange about Copy of Newspaper Publication regarding Transfer of Shares to IEPF",
+      "headline": "Cera Sanitaryware Limited has informed the Exchange about Copy of Newspaper Publication regarding Transfer of Shares to IEPF",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/CERA_10122026125453_CERANP10122026s.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_82ddb9783e7496df",
+      "version": "a52fc976067e87e3",
+      "symbol": "HDFCBANK",
+      "published_at": "2026-12-10T06:40:11+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "HDFC Bank Limited has informed the Exchange about Copy of Newspaper Publication",
+      "headline": "HDFC Bank Limited has informed the Exchange about Copy of Newspaper Publication",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_10122026120952_SE_Intimation-_PB_advertisement.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
     {
       "id": "ann_47f623b192da5d74",
       "version": "dc11137e8c637a10",
@@ -1233,126 +1313,6 @@
       "headline": "ICICI Bank Limited has informed the Exchange regarding Allotment of 907815  Shares.",
       "source": {
         "url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_27112026103857_Lettertoexchange.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_1df0d4e503c92991",
-      "version": "d692c4988634fe62",
-      "symbol": "INFY",
-      "published_at": "2026-11-26T16:47:06+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Infosys Limited has informed the Exchange regarding 'Investor Conference'.",
-      "headline": "Infosys Limited has informed the Exchange regarding 'Investor Conference'.",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/Infosys_26112026221607_SE_filing_Investor_conference_26112026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_a98a950070418260",
-      "version": "e4b1a8fba8ca3955",
-      "symbol": "SUNPHARMA",
-      "published_at": "2026-11-26T14:28:40+00:00",
-      "category": "investor_meetings",
-      "base_tier": 2,
-      "tier": 2,
-      "tier_reason": "Investor presentation / meeting",
-      "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange about Investor Presentation",
-      "headline": "Sun Pharmaceutical Industries Limited has informed the Exchange about Investor Presentation",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_26112026195823_IntimationSE20261126_Investor_Presenatation_Nov2026_Signed.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_d5938d6b4940e554",
-      "version": "5321317f1efb6140",
-      "symbol": "TITAN",
-      "published_at": "2026-11-26T11:51:22+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
-      "headline": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/Titan002_26112026171852_SECPRedemption26112026_1.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_5273966b28b0cf1c",
-      "version": "afc40d79b77006b3",
-      "symbol": "TITAN",
-      "published_at": "2026-11-26T11:39:50+00:00",
-      "category": "earnings_call",
-      "base_tier": 2,
-      "tier": 2,
-      "tier_reason": "Earnings call / investor interaction",
-      "subject": "Titan Company Limited has informed the Exchange about Schedule of meet",
-      "headline": "Titan Company Limited has informed the Exchange about Schedule of meet",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/Titan002_26112026170841_SEintimation_20_Novfinal.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_07a6297b9ac5594c",
-      "version": "0f5651b78769ec43",
-      "symbol": "TRENT",
-      "published_at": "2026-11-26T09:20:11+00:00",
-      "category": "earnings_call",
-      "base_tier": 2,
-      "tier": 2,
-      "tier_reason": "Earnings call / investor interaction",
-      "subject": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
-      "headline": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/TRENT_26112026143736_InvestorAnalystMeeting261120261.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_0ebd386c1a59e390",
-      "version": "10beb716e146a5b0",
-      "symbol": "TRENT",
-      "published_at": "2026-11-26T05:28:28+00:00",
-      "category": "earnings_call",
-      "base_tier": 2,
-      "tier": 2,
-      "tier_reason": "Earnings call / investor interaction",
-      "subject": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meetings",
-      "headline": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meetings",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/TRENT_26112026105032_InvestorAnalystMeeting26112026.pdf"
       },
       "facts": [],
       "extraction": {
