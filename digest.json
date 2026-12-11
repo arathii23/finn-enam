@@ -1,114 +1,114 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T18:34:03.557661+00:00",
+  "generated_at": "2026-12-11T10:57:01.445705+00:00",
   "checks": {
-    "finished_at": "2026-12-10T18:34:03+00:00",
+    "finished_at": "2026-12-11T10:57:01+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-10T18:34:03+00:00",
+    "last_full_check_at": "2026-12-11T10:57:01+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-10T18:34:02+00:00",
+        "checked_at": "2026-12-11T10:57:00+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-10T18:33:53+00:00",
+        "checked_at": "2026-12-11T10:56:52+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-10T18:34:03+00:00",
+        "checked_at": "2026-12-11T10:57:01+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-10T18:33:47+00:00",
+        "checked_at": "2026-12-11T10:56:48+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-10T18:33:50+00:00",
+        "checked_at": "2026-12-11T10:56:50+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-10T18:33:57+00:00",
+        "checked_at": "2026-12-11T10:56:55+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-10T18:33:51+00:00",
+        "checked_at": "2026-12-11T10:56:51+00:00",
         "error": null,
-        "announcements": 3
+        "announcements": 4
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-10T18:33:46+00:00",
+        "checked_at": "2026-12-11T10:56:46+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-10T18:33:55+00:00",
+        "checked_at": "2026-12-11T10:56:53+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-10T18:33:56+00:00",
+        "checked_at": "2026-12-11T10:56:54+00:00",
         "error": null,
-        "announcements": 0
+        "announcements": 2
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-10T18:33:49+00:00",
+        "checked_at": "2026-12-11T10:56:49+00:00",
         "error": null,
-        "announcements": 0
+        "announcements": 2
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-10T18:33:58+00:00",
+        "checked_at": "2026-12-11T10:56:56+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-10T18:34:00+00:00",
+        "checked_at": "2026-12-11T10:56:58+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-10T18:34:01+00:00",
+        "checked_at": "2026-12-11T10:56:59+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-10T18:33:59+00:00",
+        "checked_at": "2026-12-11T10:56:57+00:00",
         "error": null,
         "announcements": 2
       }
@@ -120,6 +120,106 @@
     "days": 7
   },
   "items": [
+    {
+      "id": "ann_023465a38f74c1d0",
+      "version": "504f8dad7d69b765",
+      "symbol": "MARUTI",
+      "published_at": "2026-12-11T09:47:30+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "Maruti Suzuki India Limited has informed the Exchange about Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+      "headline": "Maruti Suzuki India Limited has informed the Exchange about Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_11122026150628_StxIntimation_CCI_11Dec2026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_695ff6d242207740",
+      "version": "f499c09f4d700f90",
+      "symbol": "MARUTI",
+      "published_at": "2026-12-11T09:30:04+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "Maruti Suzuki India Limited has informed the Exchange about Copy of Newspaper Publication",
+      "headline": "Maruti Suzuki India Limited has informed the Exchange about Copy of Newspaper Publication",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_11122026145557_STxIntimation_NP_SpecialWindow.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_7fa0392f1695edd1",
+      "version": "6a049bf3a0e90184",
+      "symbol": "RELIANCE",
+      "published_at": "2026-12-11T06:39:26+00:00",
+      "category": "press_release",
+      "base_tier": 2,
+      "tier": 2,
+      "tier_reason": "Press release",
+      "subject": "Reliance Industries Limited has informed the Exchange regarding a press release dated December 11, 2026, titled  Gas Migration Dispute Settlement Agreement with RIL restores Govt. with principal and interest at current exchange rate .",
+      "headline": "Reliance Industries Limited has informed the Exchange regarding a press release dated December 11, 2026, titled  Gas Migration Dispute Settlement Agreement with RIL restores Govt. with principal and interest at current exchange rate .",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/kavinavora_11122026120916_SE_11122026MR_signed.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_d1b86fd3908e6362",
+      "version": "99a7c03b1259a5a8",
+      "symbol": "RELIANCE",
+      "published_at": "2026-12-11T06:27:21+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "Update to disclosure dated March 4, 2025 on the KG D6   Gas Migration Claims against RelianceIndustries Limited (RIL) by Government of India (GoI)",
+      "headline": "Update to disclosure dated March 4, 2025 on the KG D6   Gas Migration Claims against RelianceIndustries Limited (RIL) by Government of India (GoI)",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/kavinavora_11122026115709_SE_11122026Reg30_signed.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_312d15982e5c3e63",
+      "version": "47b0ff751736b038",
+      "symbol": "ICICIBANK",
+      "published_at": "2026-12-11T05:24:13+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "ICICI Bank Limited has informed the Exchange regarding Allotment of 265199  Shares.",
+      "headline": "ICICI Bank Limited has informed the Exchange regarding Allotment of 265199  Shares.",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_11122026105354_Lettertoexchange.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
     {
       "id": "ann_a4bed23bdc318a15",
       "version": "1132570bb2a6f455",
@@ -1233,86 +1333,6 @@
       "headline": "Titan Company Limited has informed the Exchange about Schedule of Analysts / Institutional Investors Meeting",
       "source": {
         "url": "https://nsearchives.nseindia.in/corporate/Titan002_27112026164524_SEintimation_27_Nov.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_896e0084c0550730",
-      "version": "9e8fd7a093b8ea82",
-      "symbol": "HDFCBANK",
-      "published_at": "2026-11-27T10:42:41+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "HDFC Bank Limited has informed the Exchange about Copy of Newspaper Publication",
-      "headline": "HDFC Bank Limited has informed the Exchange about Copy of Newspaper Publication",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_27112026160926_SEspecialwindowfortransferAdv27112026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_edb13187f95d8077",
-      "version": "ea679ccc4a15a251",
-      "symbol": "BHARTIARTL",
-      "published_at": "2026-11-27T09:41:00+00:00",
-      "category": "litigation",
-      "base_tier": 1,
-      "tier": 1,
-      "tier_reason": "Litigation / regulatory order",
-      "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
-      "headline": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_27112026151040_BhartiAirtelReg30disclosure.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_3fc65a6e6a755818",
-      "version": "1474e8e08274a5fa",
-      "symbol": "ICICIBANK",
-      "published_at": "2026-11-27T07:13:03+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "ICICI Bank Limited has informed the Exchange regarding 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
-      "headline": "ICICI Bank Limited has informed the Exchange regarding 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/ICICI2022_27112026124048_BSENSE27112026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_a9d70e63e6e84993",
-      "version": "2ccd6a9bc8322122",
-      "symbol": "ICICIBANK",
-      "published_at": "2026-11-27T05:10:16+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "ICICI Bank Limited has informed the Exchange regarding Allotment of 907815  Shares.",
-      "headline": "ICICI Bank Limited has informed the Exchange regarding Allotment of 907815  Shares.",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_27112026103857_Lettertoexchange.pdf"
       },
       "facts": [],
       "extraction": {
