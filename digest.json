@@ -1,125 +1,345 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-15T02:07:12.577787+00:00",
+  "generated_at": "2026-12-15T23:25:23.925485+00:00",
   "checks": {
-    "finished_at": "2026-12-15T02:07:12+00:00",
+    "finished_at": "2026-12-15T23:25:23+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-15T02:07:12+00:00",
+    "last_full_check_at": "2026-12-15T23:25:23+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-15T02:07:11+00:00",
+        "checked_at": "2026-12-15T23:25:22+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-15T02:07:03+00:00",
+        "checked_at": "2026-12-15T23:25:14+00:00",
         "error": null,
-        "announcements": 1
+        "announcements": 0
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-15T02:07:12+00:00",
+        "checked_at": "2026-12-15T23:25:23+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-15T02:06:59+00:00",
+        "checked_at": "2026-12-15T23:25:08+00:00",
         "error": null,
-        "announcements": 0
+        "announcements": 1
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-15T02:07:01+00:00",
+        "checked_at": "2026-12-15T23:25:11+00:00",
         "error": null,
         "announcements": 4
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-15T02:07:06+00:00",
+        "checked_at": "2026-12-15T23:25:17+00:00",
         "error": null,
-        "announcements": 1
+        "announcements": 0
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-15T02:07:02+00:00",
+        "checked_at": "2026-12-15T23:25:13+00:00",
         "error": null,
-        "announcements": 3
+        "announcements": 5
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-15T02:06:58+00:00",
+        "checked_at": "2026-12-15T23:25:07+00:00",
         "error": null,
-        "announcements": 1
+        "announcements": 2
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-15T02:07:04+00:00",
+        "checked_at": "2026-12-15T23:25:15+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-15T02:07:05+00:00",
+        "checked_at": "2026-12-15T23:25:16+00:00",
         "error": null,
-        "announcements": 4
+        "announcements": 5
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-15T02:07:00+00:00",
+        "checked_at": "2026-12-15T23:25:08+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-15T02:07:07+00:00",
-        "error": null,
-        "announcements": 2
-      },
-      {
-        "symbol": "TITAN",
-        "state": "fetched",
-        "checked_at": "2026-12-15T02:07:09+00:00",
+        "checked_at": "2026-12-15T23:25:18+00:00",
         "error": null,
         "announcements": 3
       },
       {
+        "symbol": "TITAN",
+        "state": "fetched",
+        "checked_at": "2026-12-15T23:25:20+00:00",
+        "error": null,
+        "announcements": 4
+      },
+      {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-15T02:07:10+00:00",
+        "checked_at": "2026-12-15T23:25:21+00:00",
         "error": null,
-        "announcements": 0
+        "announcements": 1
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-15T02:07:08+00:00",
+        "checked_at": "2026-12-15T23:25:19+00:00",
         "error": null,
-        "announcements": 2
+        "announcements": 1
       }
     ]
   },
   "window": {
-    "from": "2026-12-09",
-    "to": "2026-12-15",
+    "from": "2026-12-10",
+    "to": "2026-12-16",
     "days": 7
   },
   "items": [
+    {
+      "id": "ann_11735af9b443add4",
+      "version": "fb74be2b9789f7b2",
+      "symbol": "LT",
+      "published_at": "2026-12-15T16:16:11+00:00",
+      "category": "M&A",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "M&A / restructuring",
+      "subject": "Larsen & Toubro Limited has informed the Exchange about Completion of disposal of stake held by the Company in L&T Metro Rail (Hyderabad)Limited.",
+      "headline": "Larsen & Toubro Limited has informed the Exchange about Completion of disposal of stake held by the Company in L&T Metro Rail (Hyderabad)Limited.",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/PAM_15122026214510_SEIntimationLTMetroDivestment151226.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_ad8d373d0a0ccc90",
+      "version": "227a472c4be170e3",
+      "symbol": "ICICIBANK",
+      "published_at": "2026-12-15T16:05:29+00:00",
+      "category": "credit_rating",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "Credit rating",
+      "subject": "ICICI Bank Limited has informed the Exchange about Credit Rating",
+      "headline": "ICICI Bank Limited has informed the Exchange about Credit Rating",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ICICI2022_15122026213500_NSEBSE_15122026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_3893cce1b1ff21a1",
+      "version": "a712bed05df72c29",
+      "symbol": "ICICIBANK",
+      "published_at": "2026-12-15T15:13:00+00:00",
+      "category": "credit_rating",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "Credit rating",
+      "subject": "ICICI Bank Limited has informed the Exchange about Credit Rating",
+      "headline": "ICICI Bank Limited has informed the Exchange about Credit Rating",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ICICI2022_15122026204203_NSEBSE_15122026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_1a2be28ac28fc8e6",
+      "version": "1cf974594b6648c7",
+      "symbol": "MARUTI",
+      "published_at": "2026-12-15T12:40:59+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "Maruti Suzuki India Limited has informed the Exchange about Advance intimation regarding price increase in January 2027",
+      "headline": "Maruti Suzuki India Limited has informed the Exchange about Advance intimation regarding price increase in January 2027",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_15122026180525_StxIntimation_PriceIncrease_15Dec2026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_09110d61992c3b06",
+      "version": "e821e70ef5cd92dd",
+      "symbol": "SUNPHARMA",
+      "published_at": "2026-12-15T12:26:38+00:00",
+      "category": "credit_rating",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "Credit rating",
+      "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
+      "headline": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_15122026175603_Intimation_to_SE_-_SPILGTC_SP_Credit_Rating.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_192bd4271c90afef",
+      "version": "fb9c7d54509b093a",
+      "symbol": "HDFCBANK",
+      "published_at": "2026-12-15T12:16:37+00:00",
+      "category": "management_change",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "Management / board change",
+      "subject": "HDFC Bank Limited has informed the Exchange regarding Change in Director(s) of the company.",
+      "headline": "HDFC Bank Limited has informed the Exchange regarding Change in Director(s) of the company.",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_15122026174617_SE_Intimation_-_ID_appointment.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_499e2bd75afa7dfa",
+      "version": "12fc2f4483350679",
+      "symbol": "INFY",
+      "published_at": "2026-12-15T09:30:30+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "Infosys Limited has informed the Exchange regarding 'Infosys Recognized as a Leader in Infrastructure Outsourcing Services by Independent Research Firm'.",
+      "headline": "Infosys Limited has informed the Exchange regarding 'Infosys Recognized as a Leader in Infrastructure Outsourcing Services by Independent Research Firm'.",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/Infosys_15122026150007_PR_15122026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_49b7e7461423f04f",
+      "version": "67e37a351d757501",
+      "symbol": "HCLTECH",
+      "published_at": "2026-12-15T08:34:54+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "HCL Technologies Limited has informed the Exchange regarding Release    HCLTech and BITS Pilani WILP deepen partnership to offer higher education programs for HCLTech s TechBee early career initiative .",
+      "headline": "HCL Technologies Limited has informed the Exchange regarding Release    HCLTech and BITS Pilani WILP deepen partnership to offer higher education programs for HCLTech s TechBee early career initiative .",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/HCLTECH_15122026140435_Release15December2026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_d2fde9b1a0382ff1",
+      "version": "95340e959f2da84c",
+      "symbol": "TITAN",
+      "published_at": "2026-12-15T07:07:50+00:00",
+      "category": "earnings_call",
+      "base_tier": 2,
+      "tier": 2,
+      "tier_reason": "Earnings call / investor interaction",
+      "subject": "Titan Company Limited has informed the Exchange about Schedule of meet",
+      "headline": "Titan Company Limited has informed the Exchange about Schedule of meet",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/TITAN_15122026123716_SEintimation_15_Dec_26.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_730ffa8c9a0fb2e7",
+      "version": "47c814ea9c839e0d",
+      "symbol": "ICICIBANK",
+      "published_at": "2026-12-15T05:13:30+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "ICICI Bank Limited has informed the Exchange regarding Allotment of 174181  Shares.",
+      "headline": "ICICI Bank Limited has informed the Exchange regarding Allotment of 174181  Shares.",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_15122026104313_Lettertoexchange.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_e59148707ffb4b02",
+      "version": "85774c13f6dadd0a",
+      "symbol": "TRENT",
+      "published_at": "2026-12-15T05:12:52+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "Trent Limited has informed the Exchange about Notice of Special Window for re-lodgement of transfer requests of physical shares",
+      "headline": "Trent Limited has informed the Exchange about Notice of Special Window for re-lodgement of transfer requests of physical shares",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/TRENT_15122026104035_Reg30Noticeofrelodgementoftransferrequestsofphysicalshares.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
     {
       "id": "ann_6cff59992a2723e6",
       "version": "5ec29034c53638fe",
@@ -1133,286 +1353,6 @@
       "headline": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
       "source": {
         "url": "https://nsearchives.nseindia.in/corporate/PAM_02122026112330_PressRelease02122026-1.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_cbc21529a80561e4",
-      "version": "37f60860429d88a3",
-      "symbol": "INFY",
-      "published_at": "2026-12-01T15:06:02+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Infosys Limited has informed the Exchange regarding 'Investor Conference'.",
-      "headline": "Infosys Limited has informed the Exchange regarding 'Investor Conference'.",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/Infosys_01122026203548_SE_filing_Investor_conference_01122026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_2aa83032412a9eba",
-      "version": "d7e0fa2b9c62ebd8",
-      "symbol": "HCLTECH",
-      "published_at": "2026-12-01T12:31:38+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "HCL Technologies Limited has informed the Exchange regarding Release    HCLTech named 2026 AWS Industry Partner of the Year for Auto and Manufacturing .",
-      "headline": "HCL Technologies Limited has informed the Exchange regarding Release    HCLTech named 2026 AWS Industry Partner of the Year for Auto and Manufacturing .",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/HCLTECH_01122026180122_Release1December2026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_447ebeb209c5dae2",
-      "version": "1c371c0e5fe7e07d",
-      "symbol": "HCLTECH",
-      "published_at": "2026-12-01T12:13:41+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "HCL Technologies Limited has informed the Exchange regarding 'Intimation of Participation by the Company in Investor Conferences'.",
-      "headline": "HCL Technologies Limited has informed the Exchange regarding 'Intimation of Participation by the Company in Investor Conferences'.",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/HCLTECH_01122026174326_InvestorConferenceParticipation.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_d2686f30255dadef",
-      "version": "eb397397e0763443",
-      "symbol": "TRENT",
-      "published_at": "2026-12-01T11:04:05+00:00",
-      "category": "earnings_call",
-      "base_tier": 2,
-      "tier": 2,
-      "tier_reason": "Earnings call / investor interaction",
-      "subject": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
-      "headline": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/TRENT_01122026163238_InvestorAnalystMeeting1122026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_c8828d8cb93ce494",
-      "version": "634d3c961d821824",
-      "symbol": "RELIANCE",
-      "published_at": "2026-12-01T10:53:51+00:00",
-      "category": "litigation",
-      "base_tier": 1,
-      "tier": 1,
-      "tier_reason": "Litigation / regulatory order",
-      "subject": "Reliance Industries Limited has informed the Exchange about Action(s) taken or orders passed",
-      "headline": "Reliance Industries Limited has informed the Exchange about Action(s) taken or orders passed",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/Bparekh_01122026162251_RIL_SE_011226.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_bcd90e54f2cbcf8d",
-      "version": "ffd8857d0dcdbfe8",
-      "symbol": "SUNPHARMA",
-      "published_at": "2026-12-01T10:29:26+00:00",
-      "category": "management_change",
-      "base_tier": 1,
-      "tier": 1,
-      "tier_reason": "Management / board change",
-      "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-      "headline": "Sun Pharmaceutical Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA_ROID_105447_KMP_Doc.zip"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_c089d4354d88315f",
-      "version": "9d28225f9c9382a1",
-      "symbol": "SUNPHARMA",
-      "published_at": "2026-12-01T10:16:46+00:00",
-      "category": "management_change",
-      "base_tier": 1,
-      "tier": 1,
-      "tier_reason": "Management / board change",
-      "subject": "Resignation of Senior Management Personnel",
-      "headline": "Resignation of Senior Management Personnel",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_01122026154550_SEIntimationforresignationofSMP.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_19ffc484386c8803",
-      "version": "4c9e591d233af346",
-      "symbol": "ULTRACEMCO",
-      "published_at": "2026-12-01T09:14:42+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "UltraTech Cement Limited has informed the Exchange about Copy of Newspaper Publication",
-      "headline": "UltraTech Cement Limited has informed the Exchange about Copy of Newspaper Publication",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO_01122026144423_SEIntimation01122026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_ea8db4ed238c29b7",
-      "version": "4a343931f258dd76",
-      "symbol": "MARUTI",
-      "published_at": "2026-12-01T07:13:19+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Maruti Suzuki India Limited has informed the Exchange about Maruti Suzuki Production Volume: November 2026",
-      "headline": "Maruti Suzuki India Limited has informed the Exchange about Maruti Suzuki Production Volume: November 2026",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/MARUTI_01122026124211_STxIntimation_Prod_Nov2026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_4c7f089e65f4df66",
-      "version": "babf623937af9ccd",
-      "symbol": "MARUTI",
-      "published_at": "2026-12-01T06:59:20+00:00",
-      "category": "press_release",
-      "base_tier": 2,
-      "tier": 2,
-      "tier_reason": "Press release",
-      "subject": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated December 01, 2026, titled \"Maruti Suzuki sales in November 2026\".",
-      "headline": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated December 01, 2026, titled \"Maruti Suzuki sales in November 2026\".",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/MARUTI_01122026122054_STxIntimation_Sales_Nov2026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_0dd014f999bf7340",
-      "version": "c4cb5f6a99e87708",
-      "symbol": "ULTRACEMCO",
-      "published_at": "2026-12-01T06:11:36+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "UltraTech Cement Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "headline": "UltraTech Cement Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_01122026114126_SE_Letter_-_BM_Notice.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_ea2db1b1bfeda1d6",
-      "version": "2f0a6bd6bd0a6294",
-      "symbol": "ICICIBANK",
-      "published_at": "2026-12-01T05:18:12+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "ICICI Bank Limited has informed the Exchange regarding Allotment of 574558  Shares.",
-      "headline": "ICICI Bank Limited has informed the Exchange regarding Allotment of 574558  Shares.",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_01122026104734_Letterto_exchange.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_d5a196ea4c6a6e77",
-      "version": "e21742a5b27074e7",
-      "symbol": "LT",
-      "published_at": "2026-12-01T05:11:10+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-      "headline": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/PAM_01122026104052_PressRelease01122026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_b42493ff2c03abef",
-      "version": "70cc5b31468e9a26",
-      "symbol": "INFY",
-      "published_at": "2026-12-01T02:29:53+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Infosys Limited has informed the Exchange regarding Allotment of 283474  Shares.",
-      "headline": "Infosys Limited has informed the Exchange regarding Allotment of 283474  Shares.",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/Infosys_01122026075915_ESOP_Allotment_Batch102.pdf"
       },
       "facts": [],
       "extraction": {
