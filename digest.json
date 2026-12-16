@@ -1,125 +1,185 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T11:48:00.233703+00:00",
+  "generated_at": "2026-12-16T21:13:28.407508+00:00",
   "checks": {
-    "finished_at": "2026-12-16T11:48:00+00:00",
+    "finished_at": "2026-12-16T21:13:28+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-16T11:48:00+00:00",
+    "last_full_check_at": "2026-12-16T21:13:28+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-16T11:47:59+00:00",
+        "checked_at": "2026-12-16T21:13:27+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-16T11:47:51+00:00",
-        "error": null,
-        "announcements": 0
-      },
-      {
-        "symbol": "CERA",
-        "state": "fetched",
-        "checked_at": "2026-12-16T11:48:00+00:00",
+        "checked_at": "2026-12-16T21:13:16+00:00",
         "error": null,
         "announcements": 1
       },
       {
+        "symbol": "CERA",
+        "state": "fetched",
+        "checked_at": "2026-12-16T21:13:28+00:00",
+        "error": null,
+        "announcements": 0
+      },
+      {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-16T11:47:47+00:00",
+        "checked_at": "2026-12-16T21:13:11+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-16T11:47:49+00:00",
+        "checked_at": "2026-12-16T21:13:13+00:00",
         "error": null,
-        "announcements": 5
+        "announcements": 4
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-16T11:47:54+00:00",
+        "checked_at": "2026-12-16T21:13:21+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-16T11:47:50+00:00",
+        "checked_at": "2026-12-16T21:13:14+00:00",
         "error": null,
-        "announcements": 5
+        "announcements": 4
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-16T11:47:46+00:00",
+        "checked_at": "2026-12-16T21:13:10+00:00",
         "error": null,
-        "announcements": 2
+        "announcements": 3
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-16T11:47:52+00:00",
+        "checked_at": "2026-12-16T21:13:19+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-16T11:47:53+00:00",
+        "checked_at": "2026-12-16T21:13:20+00:00",
         "error": null,
         "announcements": 6
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-16T11:47:48+00:00",
+        "checked_at": "2026-12-16T21:13:12+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-16T11:47:55+00:00",
+        "checked_at": "2026-12-16T21:13:22+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-16T11:47:57+00:00",
+        "checked_at": "2026-12-16T21:13:24+00:00",
         "error": null,
         "announcements": 4
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-16T11:47:58+00:00",
+        "checked_at": "2026-12-16T21:13:25+00:00",
         "error": null,
-        "announcements": 2
+        "announcements": 3
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-16T11:47:56+00:00",
+        "checked_at": "2026-12-16T21:13:23+00:00",
         "error": null,
         "announcements": 2
       }
     ]
   },
   "window": {
-    "from": "2026-12-10",
-    "to": "2026-12-16",
+    "from": "2026-12-11",
+    "to": "2026-12-17",
     "days": 7
   },
   "items": [
+    {
+      "id": "ann_1ec1b321a6a8f634",
+      "version": "911b7a0d3a111a53",
+      "symbol": "INFY",
+      "published_at": "2026-12-16T15:26:45+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "Infosys Limited has informed the Exchange about Copy of Newspaper Publication",
+      "headline": "Infosys Limited has informed the Exchange about Copy of Newspaper Publication",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/Infosys_16122026205534_SE_filing_Newspaper_ad.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_e6cbb9a319af2e1b",
+      "version": "4a3ff24d052779be",
+      "symbol": "BHARTIARTL",
+      "published_at": "2026-12-16T13:48:29+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "Bharti Airtel Limited has informed the Exchange regarding 'Update on conversion of partly paid-up equity shares into fully paid-up equity shares, upon receipt of First and Final Call pursuant to Second Reminder Notice issued by the Company.'",
+      "headline": "Bharti Airtel Limited has informed the Exchange regarding 'Update on conversion of partly paid-up equity shares into fully paid-up equity shares, upon receipt of First and Final Call pursuant to Second Reminder Notice issued by the Company.'",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_16122026191737_STX_Intimation.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_1612a298e2660df5",
+      "version": "1601a1cd442bff3a",
+      "symbol": "TRENT",
+      "published_at": "2026-12-16T11:54:11+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "Trent Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+      "headline": "Trent Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/TRENT_16122026172336_BSENSE31122026signed.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
     {
       "id": "ann_29115e910d3bfb7e",
       "version": "1ffb921c331a2d1f",
@@ -1353,26 +1413,6 @@
       "headline": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
       "source": {
         "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_03122026120444_BhartiAirtelReg30disclosure.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_eb3780a2f5a1a688",
-      "version": "eac92dc295e5a014",
-      "symbol": "LT",
-      "published_at": "2026-12-02T16:14:28+00:00",
-      "category": "earnings_call",
-      "base_tier": 2,
-      "tier": 2,
-      "tier_reason": "Earnings call / investor interaction",
-      "subject": "Larsen & Toubro Limited has informed the Exchange about Schedule of meet",
-      "headline": "Larsen & Toubro Limited has informed the Exchange about Schedule of meet",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/PAM_02122026214319_Intimation02122026-1.pdf"
       },
       "facts": [],
       "extraction": {
