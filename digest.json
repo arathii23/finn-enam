@@ -1,116 +1,116 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-15T23:25:23.925485+00:00",
+  "generated_at": "2026-12-16T11:48:00.233703+00:00",
   "checks": {
-    "finished_at": "2026-12-15T23:25:23+00:00",
+    "finished_at": "2026-12-16T11:48:00+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-15T23:25:23+00:00",
+    "last_full_check_at": "2026-12-16T11:48:00+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-15T23:25:22+00:00",
+        "checked_at": "2026-12-16T11:47:59+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-15T23:25:14+00:00",
+        "checked_at": "2026-12-16T11:47:51+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-15T23:25:23+00:00",
+        "checked_at": "2026-12-16T11:48:00+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-15T23:25:08+00:00",
+        "checked_at": "2026-12-16T11:47:47+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-15T23:25:11+00:00",
+        "checked_at": "2026-12-16T11:47:49+00:00",
         "error": null,
-        "announcements": 4
+        "announcements": 5
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-15T23:25:17+00:00",
+        "checked_at": "2026-12-16T11:47:54+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-15T23:25:13+00:00",
+        "checked_at": "2026-12-16T11:47:50+00:00",
         "error": null,
         "announcements": 5
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-15T23:25:07+00:00",
+        "checked_at": "2026-12-16T11:47:46+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-15T23:25:15+00:00",
+        "checked_at": "2026-12-16T11:47:52+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-15T23:25:16+00:00",
+        "checked_at": "2026-12-16T11:47:53+00:00",
         "error": null,
-        "announcements": 5
+        "announcements": 6
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-15T23:25:08+00:00",
+        "checked_at": "2026-12-16T11:47:48+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-15T23:25:18+00:00",
+        "checked_at": "2026-12-16T11:47:55+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-15T23:25:20+00:00",
+        "checked_at": "2026-12-16T11:47:57+00:00",
         "error": null,
         "announcements": 4
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-15T23:25:21+00:00",
+        "checked_at": "2026-12-16T11:47:58+00:00",
         "error": null,
-        "announcements": 1
+        "announcements": 2
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-15T23:25:19+00:00",
+        "checked_at": "2026-12-16T11:47:56+00:00",
         "error": null,
-        "announcements": 1
+        "announcements": 2
       }
     ]
   },
@@ -120,6 +120,86 @@
     "days": 7
   },
   "items": [
+    {
+      "id": "ann_29115e910d3bfb7e",
+      "version": "1ffb921c331a2d1f",
+      "symbol": "HDFCBANK",
+      "published_at": "2026-12-16T11:21:31+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "HDFC Bank Limited has informed the Exchange regarding 'ESG Ratings'.",
+      "headline": "HDFC Bank Limited has informed the Exchange regarding 'ESG Ratings'.",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_16122026165028_SE_Intimation-_ESG_rating.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_058433baa51a5bb6",
+      "version": "bf8d9206d88e95ea",
+      "symbol": "MARUTI",
+      "published_at": "2026-12-16T10:30:16+00:00",
+      "category": "press_release",
+      "base_tier": 2,
+      "tier": 2,
+      "tier_reason": "Press release",
+      "subject": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated December 16, 2026, titled \"Maruti Suzuki partners with BPCL to deepen after-sales service network across India\".",
+      "headline": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated December 16, 2026, titled \"Maruti Suzuki partners with BPCL to deepen after-sales service network across India\".",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_16122026155240_STxIntimation_PR_ServiceMoUwithBPCL_16Dec26.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_6153bc6a45934a5f",
+      "version": "6c6ef9a1d912e53f",
+      "symbol": "TRENT",
+      "published_at": "2026-12-16T09:37:38+00:00",
+      "category": "agm_egm",
+      "base_tier": 2,
+      "tier": 2,
+      "tier_reason": "Shareholder vote / postal ballot",
+      "subject": "Trent Limited has informed the Exchange regarding Notice of Postal Ballot",
+      "headline": "Trent Limited has informed the Exchange regarding Notice of Postal Ballot",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/TRENT_16122026150718_PostalBallotNoticeAppointmentofDirectorsDec2026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_4fc1bf16e7f769bf",
+      "version": "1bc101f9402f39d0",
+      "symbol": "ULTRACEMCO",
+      "published_at": "2026-12-16T07:59:34+00:00",
+      "category": "M&A",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "M&A / restructuring",
+      "subject": "UltraTech Cement Limited has informed the Exchange about Acquisition",
+      "headline": "UltraTech Cement Limited has informed the Exchange about Acquisition",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_16122026132922_UTCL_Portlink_Incorporation.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
     {
       "id": "ann_11735af9b443add4",
       "version": "fb74be2b9789f7b2",
@@ -1293,66 +1373,6 @@
       "headline": "Larsen & Toubro Limited has informed the Exchange about Schedule of meet",
       "source": {
         "url": "https://nsearchives.nseindia.in/corporate/PAM_02122026214319_Intimation02122026-1.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_5455f955a013eddd",
-      "version": "86108eb7c363d57b",
-      "symbol": "SUNPHARMA",
-      "published_at": "2026-12-02T11:47:40+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Newspaper Advertisements about transfer of equity shares and unclaimed dividends to the Investor Education and Protection Fund (IEPF)",
-      "headline": "Newspaper Advertisements about transfer of equity shares and unclaimed dividends to the Investor Education and Protection Fund (IEPF)",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_02122026171444_SEIntimation_IEPF.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_d50f457a9783e3ed",
-      "version": "8f465978a2d8c84e",
-      "symbol": "HCLTECH",
-      "published_at": "2026-12-02T10:43:49+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "HCL Technologies Limited has informed the Exchange regarding Release   \"HCLFoundation and NIUA join hands to strengthen urban water resilience\".",
-      "headline": "HCL Technologies Limited has informed the Exchange regarding Release   \"HCLFoundation and NIUA join hands to strengthen urban water resilience\".",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/HCLTECH_02122026161336_Release2December2026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_c13392f918c2bfd0",
-      "version": "82d5da3d961420c5",
-      "symbol": "LT",
-      "published_at": "2026-12-02T05:54:00+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-      "headline": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/PAM_02122026112330_PressRelease02122026-1.pdf"
       },
       "facts": [],
       "extraction": {
