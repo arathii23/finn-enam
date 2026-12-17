@@ -1,114 +1,114 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T10:02:24.671675+00:00",
+  "generated_at": "2026-12-17T17:57:59.785542+00:00",
   "checks": {
-    "finished_at": "2026-12-17T10:02:24+00:00",
+    "finished_at": "2026-12-17T17:57:59+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-17T10:02:24+00:00",
+    "last_full_check_at": "2026-12-17T17:57:59+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-17T10:02:23+00:00",
+        "checked_at": "2026-12-17T17:57:58+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-17T10:02:15+00:00",
+        "checked_at": "2026-12-17T17:57:50+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-17T10:02:24+00:00",
+        "checked_at": "2026-12-17T17:57:59+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-17T10:02:11+00:00",
+        "checked_at": "2026-12-17T17:57:46+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-17T10:02:13+00:00",
+        "checked_at": "2026-12-17T17:57:48+00:00",
         "error": null,
         "announcements": 5
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-17T10:02:18+00:00",
+        "checked_at": "2026-12-17T17:57:53+00:00",
         "error": null,
-        "announcements": 0
+        "announcements": 1
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-17T10:02:14+00:00",
+        "checked_at": "2026-12-17T17:57:49+00:00",
         "error": null,
-        "announcements": 4
+        "announcements": 6
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-17T10:02:10+00:00",
+        "checked_at": "2026-12-17T17:57:44+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-17T10:02:16+00:00",
+        "checked_at": "2026-12-17T17:57:51+00:00",
         "error": null,
         "announcements": 4
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-17T10:02:17+00:00",
+        "checked_at": "2026-12-17T17:57:52+00:00",
         "error": null,
         "announcements": 6
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-17T10:02:12+00:00",
+        "checked_at": "2026-12-17T17:57:47+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-17T10:02:19+00:00",
+        "checked_at": "2026-12-17T17:57:54+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-17T10:02:21+00:00",
+        "checked_at": "2026-12-17T17:57:56+00:00",
         "error": null,
         "announcements": 4
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-17T10:02:22+00:00",
+        "checked_at": "2026-12-17T17:57:57+00:00",
         "error": null,
         "announcements": 4
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-17T10:02:20+00:00",
+        "checked_at": "2026-12-17T17:57:55+00:00",
         "error": null,
         "announcements": 2
       }
@@ -120,6 +120,66 @@
     "days": 7
   },
   "items": [
+    {
+      "id": "ann_3c22bc415fea5ebe",
+      "version": "7081dea8060c61ff",
+      "symbol": "ICICIBANK",
+      "published_at": "2026-12-17T16:53:25+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+      "headline": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ICICI2022_17122026222228_NSEBSE_17122026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_8e915f65be8ea014",
+      "version": "5266f0970146aa2a",
+      "symbol": "HINDUNILVR",
+      "published_at": "2026-12-17T13:30:19+00:00",
+      "category": "agm_egm",
+      "base_tier": 2,
+      "tier": 2,
+      "tier_reason": "Shareholder vote / postal ballot",
+      "subject": "Outcome of Postal Ballot and Scrutinizer's Report",
+      "headline": "Outcome of Postal Ballot and Scrutinizer's Report",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/HINDUNILVR_17122026185853_SEIntimationOutcomeofPostalBallotsigned17122026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_b75beb1d63d01ff1",
+      "version": "81c890b3e25f0f8a",
+      "symbol": "ICICIBANK",
+      "published_at": "2026-12-17T10:11:36+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "ICICI Bank Limited has informed the Exchange about disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations).",
+      "headline": "ICICI Bank Limited has informed the Exchange about disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations).",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ICICI2022_17122026153757_NSEBSE_17122026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
     {
       "id": "ann_648e2c13ede6cc9b",
       "version": "61440d31bb5b428b",
@@ -1413,66 +1473,6 @@
       "headline": "ICICI Bank Limited has informed the Exchange regarding Allotment of 35475  Shares.",
       "source": {
         "url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_04122026104058_Lettertoexchange.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_bfa8f7f82f4c3300",
-      "version": "629ad222b0e850b4",
-      "symbol": "TRENT",
-      "published_at": "2026-12-03T12:13:08+00:00",
-      "category": "earnings_call",
-      "base_tier": 2,
-      "tier": 2,
-      "tier_reason": "Earnings call / investor interaction",
-      "subject": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
-      "headline": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/TRENT_03122026174223_InvestorAnalystMeeting03122026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_b313444f0732237f",
-      "version": "68943520a7c969cf",
-      "symbol": "ULTRACEMCO",
-      "published_at": "2026-12-03T12:09:47+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "UltraTech Cement Limited has informed the Exchange about Rumour Verification - Regulation 30(11)",
-      "headline": "UltraTech Cement Limited has informed the Exchange about Rumour Verification - Regulation 30(11)",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO_03122026173833_SE03122026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_7a177d7abc34cbf1",
-      "version": "714a69d97bdcb4ae",
-      "symbol": "TITAN",
-      "published_at": "2026-12-03T11:29:40+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
-      "headline": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/TITAN_03122026165929_SECPRedemption03122026.pdf"
       },
       "facts": [],
       "extraction": {
