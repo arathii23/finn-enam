@@ -1,114 +1,114 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T22:14:29.926687+00:00",
+  "generated_at": "2026-12-18T05:36:06.727705+00:00",
   "checks": {
-    "finished_at": "2026-12-17T22:14:29+00:00",
+    "finished_at": "2026-12-18T05:36:06+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-17T22:14:29+00:00",
+    "last_full_check_at": "2026-12-18T05:36:06+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-17T22:14:28+00:00",
+        "checked_at": "2026-12-18T05:36:05+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-17T22:14:20+00:00",
+        "checked_at": "2026-12-18T05:35:57+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-17T22:14:29+00:00",
+        "checked_at": "2026-12-18T05:36:06+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-17T22:14:16+00:00",
+        "checked_at": "2026-12-18T05:35:53+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-17T22:14:18+00:00",
+        "checked_at": "2026-12-18T05:35:55+00:00",
         "error": null,
         "announcements": 5
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-17T22:14:23+00:00",
+        "checked_at": "2026-12-18T05:36:00+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-17T22:14:19+00:00",
+        "checked_at": "2026-12-18T05:35:56+00:00",
         "error": null,
-        "announcements": 5
+        "announcements": 6
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-17T22:14:15+00:00",
+        "checked_at": "2026-12-18T05:35:52+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-17T22:14:21+00:00",
+        "checked_at": "2026-12-18T05:35:58+00:00",
         "error": null,
         "announcements": 4
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-17T22:14:22+00:00",
+        "checked_at": "2026-12-18T05:35:59+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-17T22:14:17+00:00",
+        "checked_at": "2026-12-18T05:35:54+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-17T22:14:24+00:00",
+        "checked_at": "2026-12-18T05:36:01+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-17T22:14:26+00:00",
+        "checked_at": "2026-12-18T05:36:03+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-17T22:14:27+00:00",
+        "checked_at": "2026-12-18T05:36:04+00:00",
         "error": null,
         "announcements": 4
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-17T22:14:25+00:00",
+        "checked_at": "2026-12-18T05:36:02+00:00",
         "error": null,
         "announcements": 2
       }
@@ -120,6 +120,26 @@
     "days": 7
   },
   "items": [
+    {
+      "id": "ann_aec6bc3224e43495",
+      "version": "089866d34f1ea380",
+      "symbol": "ICICIBANK",
+      "published_at": "2026-12-18T05:28:32+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "ICICI Bank Limited has informed the Exchange regarding Allotment of 37510  Shares.",
+      "headline": "ICICI Bank Limited has informed the Exchange regarding Allotment of 37510  Shares.",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_18122026105729_Lettertoexchange.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
     {
       "id": "ann_3c22bc415fea5ebe",
       "version": "7081dea8060c61ff",
@@ -1453,26 +1473,6 @@
       "headline": "ICICI Bank Limited has informed the Exchange about Copy of Newspaper Publication",
       "source": {
         "url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_04122026161530_DisclosureonSpecialWindowDecember042026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_d4ab069a210c1fcb",
-      "version": "1d09bbcaa40ea523",
-      "symbol": "ICICIBANK",
-      "published_at": "2026-12-04T05:11:14+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "ICICI Bank Limited has informed the Exchange regarding Allotment of 35475  Shares.",
-      "headline": "ICICI Bank Limited has informed the Exchange regarding Allotment of 35475  Shares.",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_04122026104058_Lettertoexchange.pdf"
       },
       "facts": [],
       "extraction": {
