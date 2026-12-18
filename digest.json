@@ -1,125 +1,205 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-18T12:58:54.731687+00:00",
+  "generated_at": "2026-12-18T19:50:12.028868+00:00",
   "checks": {
-    "finished_at": "2026-12-18T12:58:54+00:00",
+    "finished_at": "2026-12-18T19:50:11+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-18T12:58:54+00:00",
+    "last_full_check_at": "2026-12-18T19:50:11+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-18T12:58:53+00:00",
+        "checked_at": "2026-12-18T19:50:10+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-18T12:58:45+00:00",
+        "checked_at": "2026-12-18T19:50:02+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-18T12:58:54+00:00",
+        "checked_at": "2026-12-18T19:50:11+00:00",
         "error": null,
-        "announcements": 0
+        "announcements": 2
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-18T12:58:39+00:00",
+        "checked_at": "2026-12-18T19:49:58+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-18T12:58:42+00:00",
+        "checked_at": "2026-12-18T19:50:01+00:00",
         "error": null,
         "announcements": 5
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-18T12:58:48+00:00",
+        "checked_at": "2026-12-18T19:50:05+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-18T12:58:44+00:00",
+        "checked_at": "2026-12-18T19:50:01+00:00",
         "error": null,
         "announcements": 7
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-18T12:58:38+00:00",
+        "checked_at": "2026-12-18T19:49:57+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-18T12:58:46+00:00",
+        "checked_at": "2026-12-18T19:50:03+00:00",
         "error": null,
         "announcements": 4
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-18T12:58:47+00:00",
+        "checked_at": "2026-12-18T19:50:05+00:00",
         "error": null,
-        "announcements": 3
+        "announcements": 2
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-18T12:58:40+00:00",
+        "checked_at": "2026-12-18T19:49:59+00:00",
         "error": null,
-        "announcements": 1
+        "announcements": 2
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-18T12:58:49+00:00",
+        "checked_at": "2026-12-18T19:50:06+00:00",
         "error": null,
-        "announcements": 1
+        "announcements": 2
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-18T12:58:51+00:00",
+        "checked_at": "2026-12-18T19:50:08+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-18T12:58:52+00:00",
+        "checked_at": "2026-12-18T19:50:09+00:00",
         "error": null,
         "announcements": 4
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-18T12:58:50+00:00",
+        "checked_at": "2026-12-18T19:50:07+00:00",
         "error": null,
         "announcements": 2
       }
     ]
   },
   "window": {
-    "from": "2026-12-12",
-    "to": "2026-12-18",
+    "from": "2026-12-13",
+    "to": "2026-12-19",
     "days": 7
   },
   "items": [
+    {
+      "id": "ann_6a1a28d6f226136c",
+      "version": "c679bf02c4e4005f",
+      "symbol": "RELIANCE",
+      "published_at": "2026-12-18T17:45:05+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "This is to inform that Radisys Systems Equipment Trading (Shanghai) Co., Ltd. ( Radisys Shanghai ), a step-down subsidiary of the Company, had filed for voluntary dissolution and as per certificate received from China (Shanghai) Pilot Free Trade Zone Administration for Market Regulation, Radisys Shanghai stands dissolved effective December 16, 2026.",
+      "headline": "This is to inform that Radisys Systems Equipment Trading (Shanghai) Co., Ltd. ( Radisys Shanghai ), a step-down subsidiary of the Company, had filed for voluntary dissolution and as per certificate received from China (Shanghai) Pilot Free Trade Zone Administration for Market Regulation, Radisys Shanghai stands dissolved effective December 16, 2026.",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/kavinavora_18122026231440_SE18122026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_4abd5fc8927315c8",
+      "version": "1b0efad550b955d1",
+      "symbol": "CERA",
+      "published_at": "2026-12-18T14:59:21+00:00",
+      "category": "management_change",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "Management / board change",
+      "subject": "Cera Sanitaryware Limited has informed the Exchange regarding Change in Director(s) of the company.",
+      "headline": "Cera Sanitaryware Limited has informed the Exchange regarding Change in Director(s) of the company.",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/CERA_18122026202516_CERAREG3018122026s.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_0c104a626bc90c79",
+      "version": "d2c7d592dea46322",
+      "symbol": "CERA",
+      "published_at": "2026-12-18T14:40:39+00:00",
+      "category": "agm_egm",
+      "base_tier": 2,
+      "tier": 2,
+      "tier_reason": "Shareholder vote / postal ballot",
+      "subject": "Cera Sanitaryware Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
+      "headline": "Cera Sanitaryware Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/CERA_18122026200949_CERAREG4418122026s.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_cb434104bedc51a9",
+      "version": "0bed3a7e9fd1f339",
+      "symbol": "SUNPHARMA",
+      "published_at": "2026-12-18T14:21:08+00:00",
+      "category": "credit_rating",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "Credit rating",
+      "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
+      "headline": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_18122026194647_Intimation_to_SE_SPIL_Organon_Moody_Credit_Rating.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
     {
       "id": "ann_3c0cbb1c30857bb6",
       "version": "2ed0c49c78d5bad1",
