@@ -1,114 +1,114 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-20T19:24:13.968477+00:00",
+  "generated_at": "2026-12-21T00:29:39.032371+00:00",
   "checks": {
-    "finished_at": "2026-12-20T19:24:13+00:00",
+    "finished_at": "2026-12-21T00:29:38+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-20T19:24:13+00:00",
+    "last_full_check_at": "2026-12-21T00:29:38+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-20T19:24:12+00:00",
+        "checked_at": "2026-12-21T00:29:37+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-20T19:24:04+00:00",
+        "checked_at": "2026-12-21T00:29:30+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-20T19:24:13+00:00",
+        "checked_at": "2026-12-21T00:29:38+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-20T19:23:58+00:00",
+        "checked_at": "2026-12-21T00:29:24+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-20T19:24:02+00:00",
+        "checked_at": "2026-12-21T00:29:27+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-20T19:24:07+00:00",
+        "checked_at": "2026-12-21T00:29:32+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-20T19:24:04+00:00",
+        "checked_at": "2026-12-21T00:29:29+00:00",
         "error": null,
         "announcements": 7
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-20T19:23:57+00:00",
+        "checked_at": "2026-12-21T00:29:23+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-20T19:24:05+00:00",
+        "checked_at": "2026-12-21T00:29:30+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-20T19:24:06+00:00",
+        "checked_at": "2026-12-21T00:29:32+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-20T19:23:59+00:00",
+        "checked_at": "2026-12-21T00:29:25+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-20T19:24:08+00:00",
+        "checked_at": "2026-12-21T00:29:34+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-20T19:24:10+00:00",
+        "checked_at": "2026-12-21T00:29:36+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-20T19:24:11+00:00",
+        "checked_at": "2026-12-21T00:29:36+00:00",
         "error": null,
         "announcements": 4
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-20T19:24:09+00:00",
+        "checked_at": "2026-12-21T00:29:34+00:00",
         "error": null,
         "announcements": 1
       }
