@@ -1,114 +1,114 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T02:44:12.056452+00:00",
+  "generated_at": "2026-12-22T10:27:51.186441+00:00",
   "checks": {
-    "finished_at": "2026-12-22T02:44:11+00:00",
+    "finished_at": "2026-12-22T10:27:51+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-22T02:44:11+00:00",
+    "last_full_check_at": "2026-12-22T10:27:51+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-22T02:44:11+00:00",
+        "checked_at": "2026-12-22T10:27:50+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-22T02:44:02+00:00",
+        "checked_at": "2026-12-22T10:27:42+00:00",
         "error": null,
-        "announcements": 2
+        "announcements": 3
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-22T02:44:11+00:00",
+        "checked_at": "2026-12-22T10:27:51+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-22T02:43:58+00:00",
+        "checked_at": "2026-12-22T10:27:37+00:00",
         "error": null,
-        "announcements": 2
+        "announcements": 3
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-22T02:44:01+00:00",
+        "checked_at": "2026-12-22T10:27:40+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-22T02:44:05+00:00",
+        "checked_at": "2026-12-22T10:27:44+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-22T02:44:02+00:00",
+        "checked_at": "2026-12-22T10:27:40+00:00",
         "error": null,
-        "announcements": 4
+        "announcements": 5
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-22T02:43:58+00:00",
+        "checked_at": "2026-12-22T10:27:36+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-22T02:44:03+00:00",
+        "checked_at": "2026-12-22T10:27:43+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-22T02:44:04+00:00",
+        "checked_at": "2026-12-22T10:27:44+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-22T02:44:00+00:00",
+        "checked_at": "2026-12-22T10:27:38+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-22T02:44:06+00:00",
+        "checked_at": "2026-12-22T10:27:46+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-22T02:44:08+00:00",
+        "checked_at": "2026-12-22T10:27:48+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-22T02:44:10+00:00",
+        "checked_at": "2026-12-22T10:27:49+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-22T02:44:08+00:00",
+        "checked_at": "2026-12-22T10:27:47+00:00",
         "error": null,
         "announcements": 2
       }
@@ -120,6 +120,66 @@
     "days": 7
   },
   "items": [
+    {
+      "id": "ann_af79b087a75bcfe1",
+      "version": "53a00d716eb04e8c",
+      "symbol": "HCLTECH",
+      "published_at": "2026-12-22T08:34:17+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "HCL Technologies Limited has informed the Exchange regarding Release    HCLTech launches AMD AI Factory Hub .",
+      "headline": "HCL Technologies Limited has informed the Exchange regarding Release    HCLTech launches AMD AI Factory Hub .",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/HCLTECH_22122026140346_Release22December2026signed.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_f12deeb903a2d916",
+      "version": "7b7ebc7a263b1e93",
+      "symbol": "BHARTIARTL",
+      "published_at": "2026-12-22T06:04:00+00:00",
+      "category": "press_release",
+      "base_tier": 2,
+      "tier": 2,
+      "tier_reason": "Press release",
+      "subject": "Bharti Airtel Limited has informed the Exchange regarding a press release dated December 22, 2026, titled \"Airtel launches virtual IPTV service, eliminating the need for a set-top box\".",
+      "headline": "Bharti Airtel Limited has informed the Exchange regarding a press release dated December 22, 2026, titled \"Airtel launches virtual IPTV service, eliminating the need for a set-top box\".",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_22122026113333_BhartiAirtelSTXdisclosure.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_ed27476544ee50a4",
+      "version": "ec7444a74e717365",
+      "symbol": "ICICIBANK",
+      "published_at": "2026-12-22T05:00:59+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "ICICI Bank Limited has informed the Exchange regarding Allotment of 575625  Shares.",
+      "headline": "ICICI Bank Limited has informed the Exchange regarding Allotment of 575625  Shares.",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_22122026103019_Lettertoexchange.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
     {
       "id": "ann_724613a9554dc19c",
       "version": "485d42c9d8b7325f",
@@ -1413,106 +1473,6 @@
       "headline": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
       "source": {
         "url": "https://nsearchives.nseindia.in/corporate/ICICI2022_09122026150706_BSENSE09122026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_ae9893f8dfb161a3",
-      "version": "e4fc3bdcc1bc8222",
-      "symbol": "INFY",
-      "published_at": "2026-12-08T09:57:55+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Infosys Limited has informed the Exchange regarding 'Infosys and TITAN Group Enter Strategic Collaboration to Drive AI-Led Digital Transformation'.",
-      "headline": "Infosys Limited has informed the Exchange regarding 'Infosys and TITAN Group Enter Strategic Collaboration to Drive AI-Led Digital Transformation'.",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/Infosys_08122026152740_PR_08122026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_cc37abfc788a5ad2",
-      "version": "4b28cf135a5e7b25",
-      "symbol": "LT",
-      "published_at": "2026-12-08T07:59:29+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Larsen & Toubro Limited has informed the Exchange about Execution of Joint Venture Agreement between L&T Energy Green Tech Limited and Panipat Green Hydrogen Private Limited, its subsidiary, with Torrent Power Limited",
-      "headline": "Larsen & Toubro Limited has informed the Exchange about Execution of Joint Venture Agreement between L&T Energy Green Tech Limited and Panipat Green Hydrogen Private Limited, its subsidiary, with Torrent Power Limited",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/AB_08122026132917_SE_JV_Torrent_08122026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_2faa90a0cff3a0df",
-      "version": "e872039f69d32922",
-      "symbol": "ICICIBANK",
-      "published_at": "2026-12-08T05:31:38+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "ICICI Bank Limited has informed the Exchange regarding Allotment of 623341  Shares.",
-      "headline": "ICICI Bank Limited has informed the Exchange regarding Allotment of 623341  Shares.",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_08122026110117_Lettertoexchange.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_02074b94dead5a02",
-      "version": "1a68cd2044e8ace0",
-      "symbol": "LT",
-      "published_at": "2026-12-08T04:11:37+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-      "headline": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/AB_08122026094112_SE_PressRelease_08122026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_dfc5a61454bf8e93",
-      "version": "ba08863a1c4b220a",
-      "symbol": "HCLTECH",
-      "published_at": "2026-12-08T03:30:21+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "HCL Technologies Limited has informed the Exchange about Rumour Verification - Regulation 30(11)",
-      "headline": "HCL Technologies Limited has informed the Exchange about Rumour Verification - Regulation 30(11)",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/HCLTECH_08122026090001_Clarification_Letter.pdf"
       },
       "facts": [],
       "extraction": {
