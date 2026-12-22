@@ -1,125 +1,205 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T10:27:51.186441+00:00",
+  "generated_at": "2026-12-22T19:26:28.271508+00:00",
   "checks": {
-    "finished_at": "2026-12-22T10:27:51+00:00",
+    "finished_at": "2026-12-22T19:26:28+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-22T10:27:51+00:00",
+    "last_full_check_at": "2026-12-22T19:26:28+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-22T10:27:50+00:00",
+        "checked_at": "2026-12-22T19:26:27+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-22T10:27:42+00:00",
+        "checked_at": "2026-12-22T19:26:19+00:00",
         "error": null,
-        "announcements": 3
+        "announcements": 2
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-22T10:27:51+00:00",
+        "checked_at": "2026-12-22T19:26:28+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-22T10:27:37+00:00",
+        "checked_at": "2026-12-22T19:26:13+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-22T10:27:40+00:00",
+        "checked_at": "2026-12-22T19:26:16+00:00",
         "error": null,
-        "announcements": 2
+        "announcements": 1
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-22T10:27:44+00:00",
+        "checked_at": "2026-12-22T19:26:22+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-22T10:27:40+00:00",
+        "checked_at": "2026-12-22T19:26:18+00:00",
         "error": null,
-        "announcements": 5
+        "announcements": 6
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-22T10:27:36+00:00",
+        "checked_at": "2026-12-22T19:26:12+00:00",
         "error": null,
-        "announcements": 1
+        "announcements": 0
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-22T10:27:43+00:00",
+        "checked_at": "2026-12-22T19:26:20+00:00",
         "error": null,
-        "announcements": 2
+        "announcements": 3
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-22T10:27:44+00:00",
+        "checked_at": "2026-12-22T19:26:21+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-22T10:27:38+00:00",
+        "checked_at": "2026-12-22T19:26:14+00:00",
         "error": null,
-        "announcements": 2
+        "announcements": 3
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-22T10:27:46+00:00",
+        "checked_at": "2026-12-22T19:26:23+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-22T10:27:48+00:00",
+        "checked_at": "2026-12-22T19:26:25+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-22T10:27:49+00:00",
+        "checked_at": "2026-12-22T19:26:26+00:00",
         "error": null,
-        "announcements": 3
+        "announcements": 1
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-22T10:27:47+00:00",
+        "checked_at": "2026-12-22T19:26:24+00:00",
         "error": null,
-        "announcements": 2
+        "announcements": 1
       }
     ]
   },
   "window": {
-    "from": "2026-12-16",
-    "to": "2026-12-22",
+    "from": "2026-12-17",
+    "to": "2026-12-23",
     "days": 7
   },
   "items": [
+    {
+      "id": "ann_f5dcdc02ab42ec1d",
+      "version": "0917a55b2c45ca29",
+      "symbol": "RELIANCE",
+      "published_at": "2026-12-22T16:05:02+00:00",
+      "category": "credit_rating",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "Credit rating",
+      "subject": "Reliance Industries Limited has informed the Exchange about Credit Rating",
+      "headline": "Reliance Industries Limited has informed the Exchange about Credit Rating",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/Bparekh_22122026213401_RIL_SELetter_22122026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_ddafedfae7a3e9a4",
+      "version": "ae3a41aa424cfa19",
+      "symbol": "MARUTI",
+      "published_at": "2026-12-22T12:19:49+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "Maruti Suzuki India Limited has informed the Exchange about Fire incident at one of the Company suppliers",
+      "headline": "Maruti Suzuki India Limited has informed the Exchange about Fire incident at one of the Company suppliers",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_22122026174739_StxIntimation_Fireincident_22Dec2026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_bb3343a1f0c451ee",
+      "version": "0a0f8584407b15da",
+      "symbol": "LT",
+      "published_at": "2026-12-22T11:46:50+00:00",
+      "category": "M&A",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "M&A / restructuring",
+      "subject": "Larsen & Toubro Limited has informed the Exchange about Acquisition",
+      "headline": "Larsen & Toubro Limited has informed the Exchange about Acquisition",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/AB_22122026171520_Reg30IntimationSPA.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_0e4e6c2224c8a7a2",
+      "version": "0b1e6f2a9034c3fc",
+      "symbol": "ICICIBANK",
+      "published_at": "2026-12-22T10:53:43+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "ICICI Bank Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+      "headline": "ICICI Bank Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ICICI2022_22122026162203_NSEBSE22122026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
     {
       "id": "ann_af79b087a75bcfe1",
       "version": "53a00d716eb04e8c",
