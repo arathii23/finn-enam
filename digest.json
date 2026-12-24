@@ -1,116 +1,116 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T01:33:55.969136+00:00",
+  "generated_at": "2026-12-24T10:39:03.640045+00:00",
   "checks": {
-    "finished_at": "2026-12-24T01:33:55+00:00",
+    "finished_at": "2026-12-24T10:39:03+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-24T01:33:55+00:00",
+    "last_full_check_at": "2026-12-24T10:39:03+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-24T01:33:54+00:00",
+        "checked_at": "2026-12-24T10:39:02+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-24T01:33:46+00:00",
+        "checked_at": "2026-12-24T10:38:54+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-24T01:33:55+00:00",
+        "checked_at": "2026-12-24T10:39:03+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-24T01:33:40+00:00",
+        "checked_at": "2026-12-24T10:38:48+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-24T01:33:42+00:00",
+        "checked_at": "2026-12-24T10:38:51+00:00",
         "error": null,
-        "announcements": 0
+        "announcements": 1
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-24T01:33:49+00:00",
+        "checked_at": "2026-12-24T10:38:57+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-24T01:33:44+00:00",
+        "checked_at": "2026-12-24T10:38:53+00:00",
         "error": null,
-        "announcements": 5
+        "announcements": 6
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-24T01:33:39+00:00",
+        "checked_at": "2026-12-24T10:38:47+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-24T01:33:47+00:00",
+        "checked_at": "2026-12-24T10:38:55+00:00",
         "error": null,
         "announcements": 4
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-24T01:33:48+00:00",
+        "checked_at": "2026-12-24T10:38:56+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-24T01:33:41+00:00",
+        "checked_at": "2026-12-24T10:38:49+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-24T01:33:50+00:00",
+        "checked_at": "2026-12-24T10:38:58+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-24T01:33:52+00:00",
+        "checked_at": "2026-12-24T10:39:00+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-24T01:33:53+00:00",
+        "checked_at": "2026-12-24T10:39:01+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-24T01:33:51+00:00",
+        "checked_at": "2026-12-24T10:38:59+00:00",
         "error": null,
-        "announcements": 1
+        "announcements": 3
       }
     ]
   },
@@ -120,6 +120,86 @@
     "days": 7
   },
   "items": [
+    {
+      "id": "ann_9cfcedd885adfb5e",
+      "version": "ccaf45cd62daa11e",
+      "symbol": "ULTRACEMCO",
+      "published_at": "2026-12-24T09:12:22+00:00",
+      "category": "litigation",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "Litigation / regulatory order",
+      "subject": "UltraTech Cement Limited has informed the Exchange about order passed by Additional Commissioner, CGST, Nagpur-I, Maharashtra",
+      "headline": "UltraTech Cement Limited has informed the Exchange about order passed by Additional Commissioner, CGST, Nagpur-I, Maharashtra",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_24122026144158_GST_order.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_db33ad1757908f18",
+      "version": "8b02e80890ae178d",
+      "symbol": "ULTRACEMCO",
+      "published_at": "2026-12-24T09:11:32+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "UltraTech Cement Limited has informed the Exchange about Copy of Newspaper Publication",
+      "headline": "UltraTech Cement Limited has informed the Exchange about Copy of Newspaper Publication",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO_24122026143930_SEIntimation24122026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_8fac79c7221e7b7c",
+      "version": "e7a6581a7a9fd22c",
+      "symbol": "HDFCBANK",
+      "published_at": "2026-12-24T07:13:56+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "HDFC Bank Limited has informed the Exchange regarding Allotment of 242242  Shares.",
+      "headline": "HDFC Bank Limited has informed the Exchange regarding Allotment of 242242  Shares.",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_24122026124024_SELetterESOP24122026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_0efb8446a467aec6",
+      "version": "55426cd2e0e52f40",
+      "symbol": "ICICIBANK",
+      "published_at": "2026-12-24T06:28:26+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "ICICI Bank Limited has informed the Exchange regarding Allotment of 193568  Shares.",
+      "headline": "ICICI Bank Limited has informed the Exchange regarding Allotment of 193568  Shares.",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_24122026115715_Lettertoexchange.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
     {
       "id": "ann_cfdf1d4e807fd576",
       "version": "8aa0baef9204e50e",
@@ -1533,46 +1613,6 @@
       "headline": "ICICI Bank Limited has informed the Exchange about disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - This is to inform you that ICICI Bank Limited, acting through its IFSC Banking Unit, has, today, at 3:25 p.m. IST priced USD 60 million Senior Unsecured Floating Rate Notes under the USD 7.5 billion Global Medium Term Note Programme of the Bank.",
       "source": {
         "url": "https://nsearchives.nseindia.in/corporate/ICICI2022_10122026185434_NSEBSE10122026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_8f1fd26c45275415",
-      "version": "6b7a78b0f87e87f3",
-      "symbol": "CERA",
-      "published_at": "2026-12-10T07:25:24+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Cera Sanitaryware Limited has informed the Exchange about Copy of Newspaper Publication regarding Transfer of Shares to IEPF",
-      "headline": "Cera Sanitaryware Limited has informed the Exchange about Copy of Newspaper Publication regarding Transfer of Shares to IEPF",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/CERA_10122026125453_CERANP10122026s.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_82ddb9783e7496df",
-      "version": "a52fc976067e87e3",
-      "symbol": "HDFCBANK",
-      "published_at": "2026-12-10T06:40:11+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "HDFC Bank Limited has informed the Exchange about Copy of Newspaper Publication",
-      "headline": "HDFC Bank Limited has informed the Exchange about Copy of Newspaper Publication",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_10122026120952_SE_Intimation-_PB_advertisement.pdf"
       },
       "facts": [],
       "extraction": {
