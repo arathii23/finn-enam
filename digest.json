@@ -1,122 +1,122 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T13:35:49.687107+00:00",
+  "generated_at": "2026-12-27T19:52:14.961539+00:00",
   "checks": {
-    "finished_at": "2026-12-27T13:35:49+00:00",
+    "finished_at": "2026-12-27T19:52:14+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-27T13:35:49+00:00",
+    "last_full_check_at": "2026-12-27T19:52:14+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-27T13:35:48+00:00",
+        "checked_at": "2026-12-27T19:52:13+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-27T13:35:40+00:00",
+        "checked_at": "2026-12-27T19:52:05+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-27T13:35:49+00:00",
+        "checked_at": "2026-12-27T19:52:14+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-27T13:35:34+00:00",
+        "checked_at": "2026-12-27T19:51:59+00:00",
         "error": null,
-        "announcements": 3
+        "announcements": 1
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-27T13:35:37+00:00",
+        "checked_at": "2026-12-27T19:52:02+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-27T13:35:43+00:00",
+        "checked_at": "2026-12-27T19:52:08+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-27T13:35:39+00:00",
+        "checked_at": "2026-12-27T19:52:05+00:00",
         "error": null,
         "announcements": 4
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-27T13:35:33+00:00",
+        "checked_at": "2026-12-27T19:51:58+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-27T13:35:41+00:00",
+        "checked_at": "2026-12-27T19:52:06+00:00",
         "error": null,
-        "announcements": 4
+        "announcements": 3
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-27T13:35:42+00:00",
+        "checked_at": "2026-12-27T19:52:07+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-27T13:35:35+00:00",
+        "checked_at": "2026-12-27T19:52:00+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-27T13:35:44+00:00",
+        "checked_at": "2026-12-27T19:52:09+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-27T13:35:46+00:00",
+        "checked_at": "2026-12-27T19:52:11+00:00",
         "error": null,
-        "announcements": 2
+        "announcements": 1
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-27T13:35:47+00:00",
+        "checked_at": "2026-12-27T19:52:12+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-27T13:35:45+00:00",
+        "checked_at": "2026-12-27T19:52:10+00:00",
         "error": null,
-        "announcements": 3
+        "announcements": 2
       }
     ]
   },
   "window": {
-    "from": "2026-12-21",
-    "to": "2026-12-27",
+    "from": "2026-12-22",
+    "to": "2026-12-28",
     "days": 7
   },
   "items": [
