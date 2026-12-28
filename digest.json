@@ -1,125 +1,185 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T11:49:32.468000+00:00",
+  "generated_at": "2026-12-28T22:40:49.516236+00:00",
   "checks": {
-    "finished_at": "2026-12-28T11:49:32+00:00",
+    "finished_at": "2026-12-28T22:40:49+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-28T11:49:32+00:00",
+    "last_full_check_at": "2026-12-28T22:40:49+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-28T11:49:31+00:00",
+        "checked_at": "2026-12-28T22:40:48+00:00",
         "error": null,
-        "announcements": 0
+        "announcements": 1
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-28T11:49:23+00:00",
+        "checked_at": "2026-12-28T22:40:39+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-28T11:49:32+00:00",
-        "error": null,
-        "announcements": 0
-      },
-      {
-        "symbol": "HCLTECH",
-        "state": "fetched",
-        "checked_at": "2026-12-28T11:49:18+00:00",
+        "checked_at": "2026-12-28T22:40:49+00:00",
         "error": null,
         "announcements": 1
       },
       {
+        "symbol": "HCLTECH",
+        "state": "fetched",
+        "checked_at": "2026-12-28T22:40:33+00:00",
+        "error": null,
+        "announcements": 0
+      },
+      {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-28T11:49:20+00:00",
+        "checked_at": "2026-12-28T22:40:36+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-28T11:49:26+00:00",
+        "checked_at": "2026-12-28T22:40:42+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-28T11:49:22+00:00",
+        "checked_at": "2026-12-28T22:40:38+00:00",
         "error": null,
-        "announcements": 4
+        "announcements": 2
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-28T11:49:16+00:00",
+        "checked_at": "2026-12-28T22:40:32+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-28T11:49:24+00:00",
+        "checked_at": "2026-12-28T22:40:40+00:00",
         "error": null,
-        "announcements": 4
+        "announcements": 3
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-28T11:49:25+00:00",
+        "checked_at": "2026-12-28T22:40:41+00:00",
         "error": null,
-        "announcements": 2
+        "announcements": 1
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-28T11:49:18+00:00",
+        "checked_at": "2026-12-28T22:40:34+00:00",
         "error": null,
-        "announcements": 2
+        "announcements": 1
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-28T11:49:27+00:00",
+        "checked_at": "2026-12-28T22:40:43+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-28T11:49:29+00:00",
+        "checked_at": "2026-12-28T22:40:46+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-28T11:49:30+00:00",
+        "checked_at": "2026-12-28T22:40:47+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-28T11:49:28+00:00",
+        "checked_at": "2026-12-28T22:40:44+00:00",
         "error": null,
         "announcements": 2
       }
     ]
   },
   "window": {
-    "from": "2026-12-22",
-    "to": "2026-12-28",
+    "from": "2026-12-23",
+    "to": "2026-12-29",
     "days": 7
   },
   "items": [
+    {
+      "id": "ann_20ab73c3ada10a4b",
+      "version": "143cd5c572228b59",
+      "symbol": "CERA",
+      "published_at": "2026-12-28T12:16:26+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "Cera Sanitaryware Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+      "headline": "Cera Sanitaryware Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/CERA_28122026174605_CERATWC28122026s.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_cdfaabcb614cc59b",
+      "version": "ae928e34f2caeae2",
+      "symbol": "ASTRAL",
+      "published_at": "2026-12-28T12:09:42+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "Astral Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+      "headline": "Astral Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ASTRAL_28122026173928_Trading_Window_Q3.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_8d7a79629d6ace97",
+      "version": "b1b179b0db3a0e66",
+      "symbol": "BHARTIARTL",
+      "published_at": "2026-12-28T12:06:16+00:00",
+      "category": "litigation",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "Litigation / regulatory order",
+      "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+      "headline": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_28122026173254_BhartiAirtelReg30disclosure.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
     {
       "id": "ann_9fd80a1d80d9976e",
       "version": "7860b53faa0889c6",
@@ -1333,106 +1393,6 @@
       "headline": "Trent Limited has informed the Exchange about Notice of Special Window for re-lodgement of transfer requests of physical shares",
       "source": {
         "url": "https://nsearchives.nseindia.in/corporate/TRENT_15122026104035_Reg30Noticeofrelodgementoftransferrequestsofphysicalshares.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_6cff59992a2723e6",
-      "version": "5ec29034c53638fe",
-      "symbol": "TITAN",
-      "published_at": "2026-12-14T14:39:00+00:00",
-      "category": "fund_raise",
-      "base_tier": 1,
-      "tier": 1,
-      "tier_reason": "Fund raising / allotment",
-      "subject": "Titan Company Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis",
-      "headline": "Titan Company Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/Titan002_14122026200842_SEallotint.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_3d743c94796ca26f",
-      "version": "a958db219d16ba1a",
-      "symbol": "LT",
-      "published_at": "2026-12-14T14:38:17+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Larsen & Toubro Limited has informed the Exchange about Execution of Shareholders  Agreement and Share Subscription Agreement by Vyoma.AI Limited and its subsidiary, LTN Compute Private Limited, with NVIDIA Corporation and allotment of shares subscribed",
-      "headline": "Larsen & Toubro Limited has informed the Exchange about Execution of Shareholders  Agreement and Share Subscription Agreement by Vyoma.AI Limited and its subsidiary, LTN Compute Private Limited, with NVIDIA Corporation and allotment of shares subscribed",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/AB_14122026200800_SEIntimation_Saleofdisposal_LTNCPL.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_93a17f2c531c0608",
-      "version": "bc6dc4c8d9c317a7",
-      "symbol": "HDFCBANK",
-      "published_at": "2026-12-14T14:36:32+00:00",
-      "category": "management_change",
-      "base_tier": 1,
-      "tier": 1,
-      "tier_reason": "Management / board change",
-      "subject": "HDFC Bank Limited has informed the Exchange about change in Management",
-      "headline": "HDFC Bank Limited has informed the Exchange about change in Management",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_14122026200527_SE_Intimation-_N_Srinivasan.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_bd61d7ed8b8d4763",
-      "version": "91336926355aa120",
-      "symbol": "HDFCBANK",
-      "published_at": "2026-12-14T14:22:09+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "HDFC Bank Limited has informed the Exchange about  Grant Of Stock Options And Restricted Stock Units Under ESOP/RSU Scheme",
-      "headline": "HDFC Bank Limited has informed the Exchange about  Grant Of Stock Options And Restricted Stock Units Under ESOP/RSU Scheme",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_14122026194937_SE_Intimation-ESOP_grant.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_27ff9fb8c444e5c7",
-      "version": "3ed73ca8babff020",
-      "symbol": "ULTRACEMCO",
-      "published_at": "2026-12-14T13:09:37+00:00",
-      "category": "capex",
-      "base_tier": 2,
-      "tier": 2,
-      "tier_reason": "Capex / expansion",
-      "subject": "UltraTech Cement Limited has informed the Exchange about Capacity addition",
-      "headline": "UltraTech Cement Limited has informed the Exchange about Capacity addition",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_14122026183902_Capacity_expansion.pdf"
       },
       "facts": [],
       "extraction": {
