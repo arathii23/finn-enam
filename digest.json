@@ -1,114 +1,114 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T01:19:48.531542+00:00",
+  "generated_at": "2026-12-28T11:49:32.468000+00:00",
   "checks": {
-    "finished_at": "2026-12-28T01:19:48+00:00",
+    "finished_at": "2026-12-28T11:49:32+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-28T01:19:48+00:00",
+    "last_full_check_at": "2026-12-28T11:49:32+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-28T01:19:47+00:00",
+        "checked_at": "2026-12-28T11:49:31+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-28T01:19:39+00:00",
+        "checked_at": "2026-12-28T11:49:23+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-28T01:19:48+00:00",
+        "checked_at": "2026-12-28T11:49:32+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-28T01:19:33+00:00",
+        "checked_at": "2026-12-28T11:49:18+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-28T01:19:36+00:00",
+        "checked_at": "2026-12-28T11:49:20+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-28T01:19:42+00:00",
+        "checked_at": "2026-12-28T11:49:26+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-28T01:19:38+00:00",
+        "checked_at": "2026-12-28T11:49:22+00:00",
         "error": null,
         "announcements": 4
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-28T01:19:32+00:00",
+        "checked_at": "2026-12-28T11:49:16+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-28T01:19:40+00:00",
+        "checked_at": "2026-12-28T11:49:24+00:00",
         "error": null,
-        "announcements": 3
+        "announcements": 4
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-28T01:19:41+00:00",
+        "checked_at": "2026-12-28T11:49:25+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-28T01:19:34+00:00",
+        "checked_at": "2026-12-28T11:49:18+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-28T01:19:43+00:00",
+        "checked_at": "2026-12-28T11:49:27+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-28T01:19:45+00:00",
+        "checked_at": "2026-12-28T11:49:29+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-28T01:19:46+00:00",
+        "checked_at": "2026-12-28T11:49:30+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-28T01:19:44+00:00",
+        "checked_at": "2026-12-28T11:49:28+00:00",
         "error": null,
         "announcements": 2
       }
@@ -120,6 +120,26 @@
     "days": 7
   },
   "items": [
+    {
+      "id": "ann_9fd80a1d80d9976e",
+      "version": "7860b53faa0889c6",
+      "symbol": "LT",
+      "published_at": "2026-12-28T04:17:46+00:00",
+      "category": "press_release",
+      "base_tier": 2,
+      "tier": 2,
+      "tier_reason": "Press release",
+      "subject": "Larsen & Toubro Limited has informed the Exchange regarding a press release dated December 28, 2026, titled \"L&T s Vyoma.AI unveils LTN Compute (LTN) with NVIDIA\".",
+      "headline": "Larsen & Toubro Limited has informed the Exchange regarding a press release dated December 28, 2026, titled \"L&T s Vyoma.AI unveils LTN Compute (LTN) with NVIDIA\".",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/PAM_28122026094704_PressRelease28122026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
     {
       "id": "ann_e16fae96aec23643",
       "version": "61e2af59b0f28d6e",
@@ -1413,46 +1433,6 @@
       "headline": "UltraTech Cement Limited has informed the Exchange about Capacity addition",
       "source": {
         "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_14122026183902_Capacity_expansion.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_0330a258329f81f2",
-      "version": "24e17331a5dee56c",
-      "symbol": "LT",
-      "published_at": "2026-12-14T07:59:43+00:00",
-      "category": "credit_rating",
-      "base_tier": 1,
-      "tier": 1,
-      "tier_reason": "Credit rating",
-      "subject": "Larsen & Toubro Limited has informed the Exchange about Credit Rating- New",
-      "headline": "Larsen & Toubro Limited has informed the Exchange about Credit Rating- New",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/AB_14122026132556_ESGRatingIntimtion14122026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_b190ff25de2f84fa",
-      "version": "168b63e6e46edc61",
-      "symbol": "ASTRAL",
-      "published_at": "2026-12-14T05:36:07+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Astral Limited has informed the Exchange about Copy of Newspaper Publication regarding transfer of Equity Shares to Investor Education Protection Fund (IEPF)",
-      "headline": "Astral Limited has informed the Exchange about Copy of Newspaper Publication regarding transfer of Equity Shares to Investor Education Protection Fund (IEPF)",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/ASTRAL_14122026110554_Stock_Exchange.pdf"
       },
       "facts": [],
       "extraction": {
