@@ -1,114 +1,114 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T22:40:49.516236+00:00",
+  "generated_at": "2026-12-29T07:22:24.633145+00:00",
   "checks": {
-    "finished_at": "2026-12-28T22:40:49+00:00",
+    "finished_at": "2026-12-29T07:22:24+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-28T22:40:49+00:00",
+    "last_full_check_at": "2026-12-29T07:22:24+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-28T22:40:48+00:00",
+        "checked_at": "2026-12-29T07:22:23+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-28T22:40:39+00:00",
+        "checked_at": "2026-12-29T07:22:15+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-28T22:40:49+00:00",
+        "checked_at": "2026-12-29T07:22:24+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-28T22:40:33+00:00",
+        "checked_at": "2026-12-29T07:22:10+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-28T22:40:36+00:00",
+        "checked_at": "2026-12-29T07:22:12+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-28T22:40:42+00:00",
+        "checked_at": "2026-12-29T07:22:18+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-28T22:40:38+00:00",
+        "checked_at": "2026-12-29T07:22:14+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-28T22:40:32+00:00",
+        "checked_at": "2026-12-29T07:22:09+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-28T22:40:40+00:00",
+        "checked_at": "2026-12-29T07:22:16+00:00",
         "error": null,
         "announcements": 3
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-28T22:40:41+00:00",
+        "checked_at": "2026-12-29T07:22:17+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-28T22:40:34+00:00",
+        "checked_at": "2026-12-29T07:22:11+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-28T22:40:43+00:00",
+        "checked_at": "2026-12-29T07:22:19+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-28T22:40:46+00:00",
+        "checked_at": "2026-12-29T07:22:21+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-28T22:40:47+00:00",
+        "checked_at": "2026-12-29T07:22:22+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-28T22:40:44+00:00",
+        "checked_at": "2026-12-29T07:22:20+00:00",
         "error": null,
         "announcements": 2
       }
@@ -1333,66 +1333,6 @@
       "headline": "HCL Technologies Limited has informed the Exchange regarding Release    HCLTech and BITS Pilani WILP deepen partnership to offer higher education programs for HCLTech s TechBee early career initiative .",
       "source": {
         "url": "https://nsearchives.nseindia.in/corporate/HCLTECH_15122026140435_Release15December2026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_d2fde9b1a0382ff1",
-      "version": "95340e959f2da84c",
-      "symbol": "TITAN",
-      "published_at": "2026-12-15T07:07:50+00:00",
-      "category": "earnings_call",
-      "base_tier": 2,
-      "tier": 2,
-      "tier_reason": "Earnings call / investor interaction",
-      "subject": "Titan Company Limited has informed the Exchange about Schedule of meet",
-      "headline": "Titan Company Limited has informed the Exchange about Schedule of meet",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/TITAN_15122026123716_SEintimation_15_Dec_26.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_730ffa8c9a0fb2e7",
-      "version": "47c814ea9c839e0d",
-      "symbol": "ICICIBANK",
-      "published_at": "2026-12-15T05:13:30+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "ICICI Bank Limited has informed the Exchange regarding Allotment of 174181  Shares.",
-      "headline": "ICICI Bank Limited has informed the Exchange regarding Allotment of 174181  Shares.",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_15122026104313_Lettertoexchange.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_e59148707ffb4b02",
-      "version": "85774c13f6dadd0a",
-      "symbol": "TRENT",
-      "published_at": "2026-12-15T05:12:52+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Trent Limited has informed the Exchange about Notice of Special Window for re-lodgement of transfer requests of physical shares",
-      "headline": "Trent Limited has informed the Exchange about Notice of Special Window for re-lodgement of transfer requests of physical shares",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/TRENT_15122026104035_Reg30Noticeofrelodgementoftransferrequestsofphysicalshares.pdf"
       },
       "facts": [],
       "extraction": {
