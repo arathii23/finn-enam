@@ -1,114 +1,114 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T06:47:14.615103+00:00",
+  "generated_at": "2026-12-30T17:07:58.266217+00:00",
   "checks": {
-    "finished_at": "2026-12-30T06:47:14+00:00",
+    "finished_at": "2026-12-30T17:07:58+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-30T06:47:14+00:00",
+    "last_full_check_at": "2026-12-30T17:07:58+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-30T06:47:13+00:00",
+        "checked_at": "2026-12-30T17:07:57+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-30T06:47:05+00:00",
+        "checked_at": "2026-12-30T17:07:48+00:00",
         "error": null,
         "announcements": 5
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-30T06:47:14+00:00",
+        "checked_at": "2026-12-30T17:07:58+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-30T06:46:58+00:00",
+        "checked_at": "2026-12-30T17:07:43+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-30T06:47:03+00:00",
+        "checked_at": "2026-12-30T17:07:46+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-30T06:47:08+00:00",
+        "checked_at": "2026-12-30T17:07:51+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-30T06:47:04+00:00",
+        "checked_at": "2026-12-30T17:07:48+00:00",
         "error": null,
-        "announcements": 1
+        "announcements": 2
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-30T06:46:57+00:00",
+        "checked_at": "2026-12-30T17:07:42+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-30T06:47:06+00:00",
+        "checked_at": "2026-12-30T17:07:49+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-30T06:47:07+00:00",
+        "checked_at": "2026-12-30T17:07:50+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-30T06:47:00+00:00",
+        "checked_at": "2026-12-30T17:07:44+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-30T06:47:09+00:00",
+        "checked_at": "2026-12-30T17:07:53+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-30T06:47:11+00:00",
+        "checked_at": "2026-12-30T17:07:55+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-30T06:47:12+00:00",
+        "checked_at": "2026-12-30T17:07:56+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-30T06:47:10+00:00",
+        "checked_at": "2026-12-30T17:07:54+00:00",
         "error": null,
         "announcements": 3
       }
@@ -120,6 +120,26 @@
     "days": 7
   },
   "items": [
+    {
+      "id": "ann_ca1d72ef49b38110",
+      "version": "70d1fb8f75da51e9",
+      "symbol": "ICICIBANK",
+      "published_at": "2026-12-30T11:08:08+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "ICICI Bank Limited has informed the Exchange regarding 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+      "headline": "ICICI Bank Limited has informed the Exchange regarding 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ICICI2022_30122026163550_NSEBSE30122026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
     {
       "id": "ann_9eea55b300c4f5ce",
       "version": "ca82ab6e247eaa9c",
@@ -1153,146 +1173,6 @@
       "headline": "Please find attached a media release by the Company, titled  Reliance in partnership with ONGC Videsh and Repsol signs agreement with PDVSA for Carabobo 1 Centro Norte project .",
       "source": {
         "url": "https://nsearchives.nseindia.in/corporate/kavinavora_17122026081958_17122026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_1ec1b321a6a8f634",
-      "version": "911b7a0d3a111a53",
-      "symbol": "INFY",
-      "published_at": "2026-12-16T15:26:45+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Infosys Limited has informed the Exchange about Copy of Newspaper Publication",
-      "headline": "Infosys Limited has informed the Exchange about Copy of Newspaper Publication",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/Infosys_16122026205534_SE_filing_Newspaper_ad.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_e6cbb9a319af2e1b",
-      "version": "4a3ff24d052779be",
-      "symbol": "BHARTIARTL",
-      "published_at": "2026-12-16T13:48:29+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Bharti Airtel Limited has informed the Exchange regarding 'Update on conversion of partly paid-up equity shares into fully paid-up equity shares, upon receipt of First and Final Call pursuant to Second Reminder Notice issued by the Company.'",
-      "headline": "Bharti Airtel Limited has informed the Exchange regarding 'Update on conversion of partly paid-up equity shares into fully paid-up equity shares, upon receipt of First and Final Call pursuant to Second Reminder Notice issued by the Company.'",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_16122026191737_STX_Intimation.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_1612a298e2660df5",
-      "version": "1601a1cd442bff3a",
-      "symbol": "TRENT",
-      "published_at": "2026-12-16T11:54:11+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Trent Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "headline": "Trent Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/TRENT_16122026172336_BSENSE31122026signed.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_29115e910d3bfb7e",
-      "version": "1ffb921c331a2d1f",
-      "symbol": "HDFCBANK",
-      "published_at": "2026-12-16T11:21:31+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "HDFC Bank Limited has informed the Exchange regarding 'ESG Ratings'.",
-      "headline": "HDFC Bank Limited has informed the Exchange regarding 'ESG Ratings'.",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_16122026165028_SE_Intimation-_ESG_rating.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_058433baa51a5bb6",
-      "version": "bf8d9206d88e95ea",
-      "symbol": "MARUTI",
-      "published_at": "2026-12-16T10:30:16+00:00",
-      "category": "press_release",
-      "base_tier": 2,
-      "tier": 2,
-      "tier_reason": "Press release",
-      "subject": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated December 16, 2026, titled \"Maruti Suzuki partners with BPCL to deepen after-sales service network across India\".",
-      "headline": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated December 16, 2026, titled \"Maruti Suzuki partners with BPCL to deepen after-sales service network across India\".",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_16122026155240_STxIntimation_PR_ServiceMoUwithBPCL_16Dec26.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_6153bc6a45934a5f",
-      "version": "6c6ef9a1d912e53f",
-      "symbol": "TRENT",
-      "published_at": "2026-12-16T09:37:38+00:00",
-      "category": "agm_egm",
-      "base_tier": 2,
-      "tier": 2,
-      "tier_reason": "Shareholder vote / postal ballot",
-      "subject": "Trent Limited has informed the Exchange regarding Notice of Postal Ballot",
-      "headline": "Trent Limited has informed the Exchange regarding Notice of Postal Ballot",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/TRENT_16122026150718_PostalBallotNoticeAppointmentofDirectorsDec2026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_4fc1bf16e7f769bf",
-      "version": "1bc101f9402f39d0",
-      "symbol": "ULTRACEMCO",
-      "published_at": "2026-12-16T07:59:34+00:00",
-      "category": "M&A",
-      "base_tier": 1,
-      "tier": 1,
-      "tier_reason": "M&A / restructuring",
-      "subject": "UltraTech Cement Limited has informed the Exchange about Acquisition",
-      "headline": "UltraTech Cement Limited has informed the Exchange about Acquisition",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_16122026132922_UTCL_Portlink_Incorporation.pdf"
       },
       "facts": [],
       "extraction": {
