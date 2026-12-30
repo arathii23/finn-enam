@@ -1,116 +1,116 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T23:46:03.104458+00:00",
+  "generated_at": "2026-12-30T06:47:14.615103+00:00",
   "checks": {
-    "finished_at": "2026-12-29T23:46:03+00:00",
+    "finished_at": "2026-12-30T06:47:14+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-29T23:46:03+00:00",
+    "last_full_check_at": "2026-12-30T06:47:14+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-29T23:46:02+00:00",
+        "checked_at": "2026-12-30T06:47:13+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-29T23:45:53+00:00",
+        "checked_at": "2026-12-30T06:47:05+00:00",
         "error": null,
         "announcements": 5
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-29T23:46:03+00:00",
+        "checked_at": "2026-12-30T06:47:14+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-29T23:45:49+00:00",
+        "checked_at": "2026-12-30T06:46:58+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-29T23:45:51+00:00",
+        "checked_at": "2026-12-30T06:47:03+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-29T23:45:57+00:00",
+        "checked_at": "2026-12-30T06:47:08+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-29T23:45:53+00:00",
+        "checked_at": "2026-12-30T06:47:04+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-29T23:45:49+00:00",
+        "checked_at": "2026-12-30T06:46:57+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-29T23:45:55+00:00",
+        "checked_at": "2026-12-30T06:47:06+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-29T23:45:56+00:00",
+        "checked_at": "2026-12-30T06:47:07+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-29T23:45:51+00:00",
+        "checked_at": "2026-12-30T06:47:00+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-29T23:45:58+00:00",
+        "checked_at": "2026-12-30T06:47:09+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-29T23:45:59+00:00",
+        "checked_at": "2026-12-30T06:47:11+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-29T23:46:00+00:00",
+        "checked_at": "2026-12-30T06:47:12+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-29T23:45:59+00:00",
+        "checked_at": "2026-12-30T06:47:10+00:00",
         "error": null,
-        "announcements": 2
+        "announcements": 3
       }
     ]
   },
@@ -120,6 +120,26 @@
     "days": 7
   },
   "items": [
+    {
+      "id": "ann_9eea55b300c4f5ce",
+      "version": "ca82ab6e247eaa9c",
+      "symbol": "ULTRACEMCO",
+      "published_at": "2026-12-30T05:29:03+00:00",
+      "category": "litigation",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "Litigation / regulatory order",
+      "subject": "UltraTech Cement Limited has informed the Exchange about order passed by Assistant Commissioner, CGST & Central Excise, Ranchi South Division, Jharkhand",
+      "headline": "UltraTech Cement Limited has informed the Exchange about order passed by Assistant Commissioner, CGST & Central Excise, Ranchi South Division, Jharkhand",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_30122026105832_GST_order.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
     {
       "id": "ann_2918333d3dad583e",
       "version": "f975fc4bd0968139",
