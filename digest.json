@@ -1,116 +1,116 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T06:46:01.574850+00:00",
+  "generated_at": "2026-12-31T17:20:03.797607+00:00",
   "checks": {
-    "finished_at": "2026-12-31T06:46:01+00:00",
+    "finished_at": "2026-12-31T17:20:03+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2026-12-31T06:46:01+00:00",
+    "last_full_check_at": "2026-12-31T17:20:03+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2026-12-31T06:46:00+00:00",
+        "checked_at": "2026-12-31T17:20:02+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2026-12-31T06:45:52+00:00",
+        "checked_at": "2026-12-31T17:19:54+00:00",
         "error": null,
-        "announcements": 4
+        "announcements": 5
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2026-12-31T06:46:01+00:00",
+        "checked_at": "2026-12-31T17:20:03+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2026-12-31T06:45:47+00:00",
+        "checked_at": "2026-12-31T17:19:50+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2026-12-31T06:45:50+00:00",
+        "checked_at": "2026-12-31T17:19:52+00:00",
         "error": null,
-        "announcements": 0
+        "announcements": 2
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2026-12-31T06:45:55+00:00",
+        "checked_at": "2026-12-31T17:19:57+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2026-12-31T06:45:51+00:00",
+        "checked_at": "2026-12-31T17:19:53+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2026-12-31T06:45:46+00:00",
+        "checked_at": "2026-12-31T17:19:49+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2026-12-31T06:45:53+00:00",
+        "checked_at": "2026-12-31T17:19:55+00:00",
         "error": null,
-        "announcements": 1
+        "announcements": 2
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2026-12-31T06:45:54+00:00",
+        "checked_at": "2026-12-31T17:19:56+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2026-12-31T06:45:49+00:00",
+        "checked_at": "2026-12-31T17:19:51+00:00",
         "error": null,
-        "announcements": 1
+        "announcements": 2
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2026-12-31T06:45:56+00:00",
+        "checked_at": "2026-12-31T17:19:58+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2026-12-31T06:45:58+00:00",
+        "checked_at": "2026-12-31T17:20:00+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2026-12-31T06:45:59+00:00",
+        "checked_at": "2026-12-31T17:20:01+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2026-12-31T06:45:57+00:00",
+        "checked_at": "2026-12-31T17:19:59+00:00",
         "error": null,
-        "announcements": 1
+        "announcements": 3
       }
     ]
   },
@@ -120,6 +120,146 @@
     "days": 7
   },
   "items": [
+    {
+      "id": "ann_008be8d19ca25ffe",
+      "version": "6a4e2b9d8cfa3d1e",
+      "symbol": "HDFCBANK",
+      "published_at": "2026-12-31T14:55:56+00:00",
+      "category": "management_change",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "Management / board change",
+      "subject": "HDFC Bank Limited has informed the Exchange regarding Cessation of Mr Kaizad Bharucha as Executive Director of the company w.e.f. December 31, 2026.",
+      "headline": "HDFC Bank Limited has informed the Exchange regarding Cessation of Mr Kaizad Bharucha as Executive Director of the company w.e.f. December 31, 2026.",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_31122026202447_SE_Intimation_-_KB.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_b9da02a8b0dd3e4c",
+      "version": "c22bed8d17cbcd86",
+      "symbol": "HDFCBANK",
+      "published_at": "2026-12-31T13:23:57+00:00",
+      "category": "management_change",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "Management / board change",
+      "subject": "HDFC Bank Limited has informed the Exchange about change in Management",
+      "headline": "HDFC Bank Limited has informed the Exchange about change in Management",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_31122026185319_SE_Intimation_Gourab_Roy.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_de8bc5a0ff0025e0",
+      "version": "b91cbf72d9773083",
+      "symbol": "LT",
+      "published_at": "2026-12-31T11:37:00+00:00",
+      "category": "M&A",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "M&A / restructuring",
+      "subject": "Larsen & Toubro Limited has informed the Exchange about Completion of Business Transfer Agreement with Vyoma.AI Limited (Vyoma), Wholly owned Subsidiary of the Company and Share Purchase Agreement towards sale of entire stake held in L&T Network Services Private Limited (LTNSPL) to Vyoma",
+      "headline": "Larsen & Toubro Limited has informed the Exchange about Completion of Business Transfer Agreement with Vyoma.AI Limited (Vyoma), Wholly owned Subsidiary of the Company and Share Purchase Agreement towards sale of entire stake held in L&T Network Services Private Limited (LTNSPL) to Vyoma",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/PAM_31122026170608_Intimation311226.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_99aabdf171979a41",
+      "version": "3add7a5875f438b8",
+      "symbol": "ULTRACEMCO",
+      "published_at": "2026-12-31T11:19:35+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "UltraTech Cement Limited has informed the Exchange about Rumour Verification - Regulation 30(11)",
+      "headline": "UltraTech Cement Limited has informed the Exchange about Rumour Verification - Regulation 30(11)",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO_31122026164913_MPM31122026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_b0e919c252f05ef9",
+      "version": "6862d617df72acc0",
+      "symbol": "RELIANCE",
+      "published_at": "2026-12-31T11:15:43+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "Reliance Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+      "headline": "Reliance Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/Bparekh_31122026164454_SE_TWC_311226.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_321d61f5272378cf",
+      "version": "c5baa441d4da18e8",
+      "symbol": "BHARTIARTL",
+      "published_at": "2026-12-31T10:20:10+00:00",
+      "category": "litigation",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "Litigation / regulatory order",
+      "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+      "headline": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_31122026154456_BhartiAirtelReg30disclosure.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_10dc75ae0dfb5c89",
+      "version": "e129ee1209d7e0e2",
+      "symbol": "ULTRACEMCO",
+      "published_at": "2026-12-31T09:08:36+00:00",
+      "category": "litigation",
+      "base_tier": 1,
+      "tier": 1,
+      "tier_reason": "Litigation / regulatory order",
+      "subject": "UltraTech Cement Limited has informed the Exchange about order passed by Joint Commissioner CGST & Central Excise, Ujjain Commissionerate, Madhya Pradesh",
+      "headline": "UltraTech Cement Limited has informed the Exchange about order passed by Joint Commissioner CGST & Central Excise, Ujjain Commissionerate, Madhya Pradesh",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_31122026143813_GST_order.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
     {
       "id": "ann_ca1d72ef49b38110",
       "version": "70d1fb8f75da51e9",
@@ -1033,106 +1173,6 @@
       "headline": "ICICI Bank Limited has informed the Exchange regarding Allotment of 37510  Shares.",
       "source": {
         "url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_18122026105729_Lettertoexchange.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_3c22bc415fea5ebe",
-      "version": "7081dea8060c61ff",
-      "symbol": "ICICIBANK",
-      "published_at": "2026-12-17T16:53:25+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-      "headline": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/ICICI2022_17122026222228_NSEBSE_17122026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_8e915f65be8ea014",
-      "version": "5266f0970146aa2a",
-      "symbol": "HINDUNILVR",
-      "published_at": "2026-12-17T13:30:19+00:00",
-      "category": "agm_egm",
-      "base_tier": 2,
-      "tier": 2,
-      "tier_reason": "Shareholder vote / postal ballot",
-      "subject": "Outcome of Postal Ballot and Scrutinizer's Report",
-      "headline": "Outcome of Postal Ballot and Scrutinizer's Report",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/HINDUNILVR_17122026185853_SEIntimationOutcomeofPostalBallotsigned17122026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_b75beb1d63d01ff1",
-      "version": "81c890b3e25f0f8a",
-      "symbol": "ICICIBANK",
-      "published_at": "2026-12-17T10:11:36+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "ICICI Bank Limited has informed the Exchange about disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations).",
-      "headline": "ICICI Bank Limited has informed the Exchange about disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations).",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/ICICI2022_17122026153757_NSEBSE_17122026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_648e2c13ede6cc9b",
-      "version": "61440d31bb5b428b",
-      "symbol": "HDFCBANK",
-      "published_at": "2026-12-17T08:51:29+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "HDFC Bank Limited has informed the Exchange regarding Allotment of 1296876  Shares.",
-      "headline": "HDFC Bank Limited has informed the Exchange regarding Allotment of 1296876  Shares.",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_17122026142050_SELetterESOP17122026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_1ab7c76678213474",
-      "version": "5cea9280dc1d224f",
-      "symbol": "LT",
-      "published_at": "2026-12-17T08:39:45+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "Larsen & Toubro Limited has informed the Exchange about the sad demise of Shri A. M. Naik, Chairman Emeritus",
-      "headline": "Larsen & Toubro Limited has informed the Exchange about the sad demise of Shri A. M. Naik, Chairman Emeritus",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/PAM_17122026140907_AMNIntimation17122026.pdf"
       },
       "facts": [],
       "extraction": {
