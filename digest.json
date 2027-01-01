@@ -1,116 +1,116 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T07:12:30.084739+00:00",
+  "generated_at": "2027-01-01T17:35:29.544004+00:00",
   "checks": {
-    "finished_at": "2027-01-01T07:12:30+00:00",
+    "finished_at": "2027-01-01T17:35:29+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2027-01-01T07:12:30+00:00",
+    "last_full_check_at": "2027-01-01T17:35:29+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2027-01-01T07:12:28+00:00",
+        "checked_at": "2027-01-01T17:35:28+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2027-01-01T07:12:20+00:00",
+        "checked_at": "2027-01-01T17:35:20+00:00",
         "error": null,
         "announcements": 5
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2027-01-01T07:12:30+00:00",
+        "checked_at": "2027-01-01T17:35:29+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2027-01-01T07:12:15+00:00",
+        "checked_at": "2027-01-01T17:35:15+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2027-01-01T07:12:18+00:00",
+        "checked_at": "2027-01-01T17:35:18+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2027-01-01T07:12:23+00:00",
+        "checked_at": "2027-01-01T17:35:23+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2027-01-01T07:12:19+00:00",
+        "checked_at": "2027-01-01T17:35:19+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2027-01-01T07:12:15+00:00",
+        "checked_at": "2027-01-01T17:35:14+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2027-01-01T07:12:21+00:00",
+        "checked_at": "2027-01-01T17:35:21+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2027-01-01T07:12:22+00:00",
+        "checked_at": "2027-01-01T17:35:22+00:00",
         "error": null,
-        "announcements": 0
+        "announcements": 2
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2027-01-01T07:12:17+00:00",
+        "checked_at": "2027-01-01T17:35:17+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2027-01-01T07:12:24+00:00",
+        "checked_at": "2027-01-01T17:35:24+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2027-01-01T07:12:26+00:00",
+        "checked_at": "2027-01-01T17:35:26+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2027-01-01T07:12:27+00:00",
+        "checked_at": "2027-01-01T17:35:27+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2027-01-01T07:12:25+00:00",
+        "checked_at": "2027-01-01T17:35:25+00:00",
         "error": null,
-        "announcements": 3
+        "announcements": 4
       }
     ]
   },
@@ -120,6 +120,66 @@
     "days": 7
   },
   "items": [
+    {
+      "id": "ann_a48ab49e749085c7",
+      "version": "2f9d671cee844508",
+      "symbol": "MARUTI",
+      "published_at": "2027-01-01T11:02:33+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "Maruti Suzuki India Limited has informed the Exchange about Maruti Suzuki Production Volume: December 2026",
+      "headline": "Maruti Suzuki India Limited has informed the Exchange about Maruti Suzuki Production Volume: December 2026",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_01012027162922_STxIntimation_Prod_Dec2026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_31b7167e3bde636e",
+      "version": "0b8648fcd400195f",
+      "symbol": "ULTRACEMCO",
+      "published_at": "2027-01-01T08:37:24+00:00",
+      "category": "unclassified",
+      "base_tier": 3,
+      "tier": 3,
+      "tier_reason": "Routine / compliance",
+      "subject": "UltraTech Cement Limited has informed the Exchange regarding 'Authorised Key Managerial Personnel to determine materiality of an event or information and its disclosure'.",
+      "headline": "UltraTech Cement Limited has informed the Exchange regarding 'Authorised Key Managerial Personnel to determine materiality of an event or information and its disclosure'.",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_01012027140657_Stock_Exchange_Intimation_-_Change_in_KMP.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
+    {
+      "id": "ann_611effa46c3c7890",
+      "version": "60fbf52443216e89",
+      "symbol": "MARUTI",
+      "published_at": "2027-01-01T08:04:21+00:00",
+      "category": "press_release",
+      "base_tier": 2,
+      "tier": 2,
+      "tier_reason": "Press release",
+      "subject": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated January 01, 2027, titled \"Maruti Suzuki sales in December 2026\".",
+      "headline": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated January 01, 2027, titled \"Maruti Suzuki sales in December 2026\".",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_01012027132528_STxIntimation_Sales_Dec_2026.pdf"
+      },
+      "facts": [],
+      "extraction": {
+        "state": "skipped",
+        "reason": "Exchange subject only"
+      }
+    },
     {
       "id": "ann_2bfd0e2dcd09a4d4",
       "version": "bb72edd53b070c75",
@@ -1073,86 +1133,6 @@
       "headline": "This is to inform that Radisys Systems Equipment Trading (Shanghai) Co., Ltd. ( Radisys Shanghai ), a step-down subsidiary of the Company, had filed for voluntary dissolution and as per certificate received from China (Shanghai) Pilot Free Trade Zone Administration for Market Regulation, Radisys Shanghai stands dissolved effective December 16, 2026.",
       "source": {
         "url": "https://nsearchives.nseindia.in/corporate/kavinavora_18122026231440_SE18122026.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_4abd5fc8927315c8",
-      "version": "1b0efad550b955d1",
-      "symbol": "CERA",
-      "published_at": "2026-12-18T14:59:21+00:00",
-      "category": "management_change",
-      "base_tier": 1,
-      "tier": 1,
-      "tier_reason": "Management / board change",
-      "subject": "Cera Sanitaryware Limited has informed the Exchange regarding Change in Director(s) of the company.",
-      "headline": "Cera Sanitaryware Limited has informed the Exchange regarding Change in Director(s) of the company.",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/CERA_18122026202516_CERAREG3018122026s.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_0c104a626bc90c79",
-      "version": "d2c7d592dea46322",
-      "symbol": "CERA",
-      "published_at": "2026-12-18T14:40:39+00:00",
-      "category": "agm_egm",
-      "base_tier": 2,
-      "tier": 2,
-      "tier_reason": "Shareholder vote / postal ballot",
-      "subject": "Cera Sanitaryware Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
-      "headline": "Cera Sanitaryware Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/CERA_18122026200949_CERAREG4418122026s.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_cb434104bedc51a9",
-      "version": "0bed3a7e9fd1f339",
-      "symbol": "SUNPHARMA",
-      "published_at": "2026-12-18T14:21:08+00:00",
-      "category": "credit_rating",
-      "base_tier": 1,
-      "tier": 1,
-      "tier_reason": "Credit rating",
-      "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
-      "headline": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_18122026194647_Intimation_to_SE_SPIL_Organon_Moody_Credit_Rating.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_3c0cbb1c30857bb6",
-      "version": "2ed0c49c78d5bad1",
-      "symbol": "ICICIBANK",
-      "published_at": "2026-12-18T12:22:52+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "ICICI Bank Limited has informed the Exchange regarding ''Filing of  Semi-Annual Report with Director of Kanto Regional Finance Bureau.''.",
-      "headline": "ICICI Bank Limited has informed the Exchange regarding ''Filing of  Semi-Annual Report with Director of Kanto Regional Finance Bureau.''.",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/ICICI2022_18122026174851_NSEBSE_18122026.pdf"
       },
       "facts": [],
       "extraction": {
