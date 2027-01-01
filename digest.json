@@ -1,122 +1,122 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T17:35:29.544004+00:00",
+  "generated_at": "2027-01-01T23:50:22.491909+00:00",
   "checks": {
-    "finished_at": "2027-01-01T17:35:29+00:00",
+    "finished_at": "2027-01-01T23:50:22+00:00",
     "holdings_total": 15,
     "holdings_checked": 15,
-    "last_full_check_at": "2027-01-01T17:35:29+00:00",
+    "last_full_check_at": "2027-01-01T23:50:22+00:00",
     "holdings": [
       {
         "symbol": "ASTRAL",
         "state": "fetched",
-        "checked_at": "2027-01-01T17:35:28+00:00",
+        "checked_at": "2027-01-01T23:50:21+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "BHARTIARTL",
         "state": "fetched",
-        "checked_at": "2027-01-01T17:35:20+00:00",
+        "checked_at": "2027-01-01T23:50:13+00:00",
         "error": null,
         "announcements": 5
       },
       {
         "symbol": "CERA",
         "state": "fetched",
-        "checked_at": "2027-01-01T17:35:29+00:00",
+        "checked_at": "2027-01-01T23:50:22+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "HCLTECH",
         "state": "fetched",
-        "checked_at": "2027-01-01T17:35:15+00:00",
+        "checked_at": "2027-01-01T23:50:08+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "HDFCBANK",
         "state": "fetched",
-        "checked_at": "2027-01-01T17:35:18+00:00",
+        "checked_at": "2027-01-01T23:50:11+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "HINDUNILVR",
         "state": "fetched",
-        "checked_at": "2027-01-01T17:35:23+00:00",
+        "checked_at": "2027-01-01T23:50:16+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "ICICIBANK",
         "state": "fetched",
-        "checked_at": "2027-01-01T17:35:19+00:00",
+        "checked_at": "2027-01-01T23:50:12+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "INFY",
         "state": "fetched",
-        "checked_at": "2027-01-01T17:35:14+00:00",
+        "checked_at": "2027-01-01T23:50:06+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "LT",
         "state": "fetched",
-        "checked_at": "2027-01-01T17:35:21+00:00",
+        "checked_at": "2027-01-01T23:50:14+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "MARUTI",
         "state": "fetched",
-        "checked_at": "2027-01-01T17:35:22+00:00",
+        "checked_at": "2027-01-01T23:50:15+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "RELIANCE",
         "state": "fetched",
-        "checked_at": "2027-01-01T17:35:17+00:00",
+        "checked_at": "2027-01-01T23:50:10+00:00",
         "error": null,
         "announcements": 2
       },
       {
         "symbol": "SUNPHARMA",
         "state": "fetched",
-        "checked_at": "2027-01-01T17:35:24+00:00",
+        "checked_at": "2027-01-01T23:50:17+00:00",
         "error": null,
-        "announcements": 1
+        "announcements": 0
       },
       {
         "symbol": "TITAN",
         "state": "fetched",
-        "checked_at": "2027-01-01T17:35:26+00:00",
+        "checked_at": "2027-01-01T23:50:19+00:00",
         "error": null,
         "announcements": 1
       },
       {
         "symbol": "TRENT",
         "state": "fetched",
-        "checked_at": "2027-01-01T17:35:27+00:00",
+        "checked_at": "2027-01-01T23:50:20+00:00",
         "error": null,
         "announcements": 0
       },
       {
         "symbol": "ULTRACEMCO",
         "state": "fetched",
-        "checked_at": "2027-01-01T17:35:25+00:00",
+        "checked_at": "2027-01-01T23:50:18+00:00",
         "error": null,
         "announcements": 4
       }
     ]
   },
   "window": {
-    "from": "2026-12-26",
-    "to": "2027-01-01",
+    "from": "2026-12-27",
+    "to": "2027-01-02",
     "days": 7
   },
   "items": [
@@ -1113,26 +1113,6 @@
       "headline": "Larsen & Toubro Limited has informed the Exchange about Scheme of Amalgamation - Notice to Equity Shareholders and Creditors of Larsen & Toubro Limited",
       "source": {
         "url": "https://nsearchives.nseindia.in/corporate/PAM_21122026143807_SEIntimation211226.pdf"
-      },
-      "facts": [],
-      "extraction": {
-        "state": "skipped",
-        "reason": "Exchange subject only"
-      }
-    },
-    {
-      "id": "ann_6a1a28d6f226136c",
-      "version": "c679bf02c4e4005f",
-      "symbol": "RELIANCE",
-      "published_at": "2026-12-18T17:45:05+00:00",
-      "category": "unclassified",
-      "base_tier": 3,
-      "tier": 3,
-      "tier_reason": "Routine / compliance",
-      "subject": "This is to inform that Radisys Systems Equipment Trading (Shanghai) Co., Ltd. ( Radisys Shanghai ), a step-down subsidiary of the Company, had filed for voluntary dissolution and as per certificate received from China (Shanghai) Pilot Free Trade Zone Administration for Market Regulation, Radisys Shanghai stands dissolved effective December 16, 2026.",
-      "headline": "This is to inform that Radisys Systems Equipment Trading (Shanghai) Co., Ltd. ( Radisys Shanghai ), a step-down subsidiary of the Company, had filed for voluntary dissolution and as per certificate received from China (Shanghai) Pilot Free Trade Zone Administration for Market Regulation, Radisys Shanghai stands dissolved effective December 16, 2026.",
-      "source": {
-        "url": "https://nsearchives.nseindia.in/corporate/kavinavora_18122026231440_SE18122026.pdf"
       },
       "facts": [],
       "extraction": {
